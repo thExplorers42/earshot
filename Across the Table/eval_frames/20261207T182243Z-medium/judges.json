@@ -1,0 +1,66 @@
+{
+  "critic": {
+    "scores": {
+      "alignment_of_prompt_to_result": 6,
+      "interaction_fidelity": 6,
+      "spatial_usage": 7,
+      "asset_quality": 6,
+      "visual_quality": 5,
+      "cognitive_load": 6,
+      "overall_quality": 6,
+      "expected_engagement": 7,
+      "global_score": 6
+    },
+    "comments": {
+      "alignment_of_prompt_to_result": "The signature turn-to-find-the-caption moment and both profiles are Met, but the button-clear rule is broken (F1), outlines are invisible (F3), the cue is not at the edge (F4) and live mic is absent.",
+      "interaction_fidelity": "Pinches resolved and the conversation genuinely waits for the head turn, but recall, Spanish and guide arrival were never shown working here.",
+      "spatial_usage": "Per-speaker captions, a migrating control strip and directional spatial voices are real spatial design, not a floating window.",
+      "asset_quality": "Poly Haven furniture is solid, but the MakeHuman diners have flat untextured clothing, glassy eyes and a T-pose pointing arm.",
+      "visual_quality": "Calm warm café and legible type, undercut by an arm through a button, guide HUD across Leo's chest and speakers filling half the view.",
+      "cognitive_load": "A two-choice start is clear, yet the guide repeats one callout every 3.9 s forever when you stand still (F5).",
+      "overall_quality": "Cohesive concept with honest labels, but the audio-first half looks unfinished on screen.",
+      "expected_engagement": "The off-view caption payoff is genuinely show-a-friend material."
+    },
+    "global_score_rationale": "Judgment weighted toward prompt alignment and visible defects, because a demo judged on screen lives or dies on what the viewer actually sees.",
+    "bottom_line": "Maya says 'it's yours' and then karate-chops the Spanish button: the captions are inclusive, the choreography is not.",
+    "improvements": [
+      "Move the control strip out of Maya's pointing sweep or retarget the point gesture so no speaker ever covers a button.",
+      "Reposition the guide HUD and Stop guide button clear of Leo and the table, and raise the amber outlines into the display window so they are visible on screen.",
+      "Push the 'Leo →' cue to the true view edge and shrink it into a small arrow with a pulse.",
+      "Back off the speakers or scale framing so a head and torso do not fill half the display.",
+      "Throttle or vary the repeated guide callout when the user is stationary, and make the sonar rise in pitch, not just rate."
+    ]
+  },
+  "scientist": {
+    "scores": {
+      "alignment_of_prompt_to_result": 6,
+      "interaction_fidelity": 7,
+      "spatial_usage": 7,
+      "asset_quality": 6,
+      "visual_quality": 6,
+      "cognitive_load": 6,
+      "overall_quality": 7,
+      "expected_engagement": 7,
+      "global_score": 7
+    },
+    "comments": {
+      "alignment_of_prompt_to_result": "Expectations table: 6 Met (core off-view caption, per-speaker captions, honest labels, both profiles), 8 Partial (F1, F3, F4), 4 Unverified kept unknown, none Missing.",
+      "interaction_fidelity": "Both pinches changed state in logs and log 'saw Leo' follows the yaw in preview_03; recall and translation rest on pre-existing LEAF only.",
+      "spatial_usage": "Captions anchored per speaker (preview_03 vs preview_04) and voice sources at speakers/markers with spatialAudio enabled; guide HUD overlap (F2) and floor-level outlines (F3) reduce coherence.",
+      "asset_quality": "Detailed CC0 furniture and real synthetic voice clips, offset by untextured clothing and stiff arm pose (preview_04); audio quality unverified (L4).",
+      "visual_quality": "Consistent warm lighting and legible Atkinson text across frames, with composition overlaps in preview_04-06 and crowding (F8).",
+      "cognitive_load": "Clear two-button start (preview_01) and line counters help, but occluded toggle (F1) and endless repeated callouts (F5) add friction.",
+      "overall_quality": "Default weights 0.25*7 + 0.25*7 + 0.40*6 + 0.10*6 = 6.5, rounded half-up to 7.",
+      "expected_engagement": "The documented signature moment (preview_02 to preview_03) is a strong, novel accessibility hook."
+    },
+    "global_score_rationale": "Weighted: 0.40*IF(7) + 0.30*SU(7) + 0.20*AQ(6) + 0.10*CL(6) = 6.7, rounded to 7; all inputs assessed from report sections and frame references.",
+    "bottom_line": "Hypothesis confirmed: the caption waits for you to turn; null hypothesis also confirmed: Maya's arm waits for the Spanish button.",
+    "improvements": [
+      "Resolve F1 by relocating the control strip outside the point-gesture sweep, then re-capture preview_04 to confirm.",
+      "Resolve F2/F3 by moving guide HUD clear of speakers and lifting outline rings into the display region; re-verify against LEAF 'Outline visible'.",
+      "Capture recall, Spanish and guide-arrival states in preview so they move from Unverified to Met.",
+      "Add pitch rise to the sonar (F6) and dedupe stationary callouts (F5).",
+      "Refresh the stale evidence/leaf-results.json that still lists the removed across_live_mic scenario."
+    ]
+  }
+}

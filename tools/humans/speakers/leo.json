@@ -1,0 +1,41 @@
+{
+  "name": "Leo",
+  "note": "Original archetype: man in his late twenties arriving from work. Built from CC0 parts; not modelled on any real person.",
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.62,
+  "weight": 0.45,
+  "height": 0.55,
+  "proportions": 0.7,
+  "race": {
+    "asian": 0.1,
+    "caucasian": 0.2,
+    "african": 0.7
+  },
+  "seed": 23,
+  "stature_m": 1.8,
+  "skin": "young_african_male",
+  "eyebrows": "eyebrow004",
+  "hair": "short02",
+  "clothes": [
+    {
+      "asset": "namuhekam_male_polo_shirt",
+      "tint": 9224400
+    },
+    {
+      "asset": "cortu_cargo_pants",
+      "tint": 12036212
+    },
+    {
+      "asset": "shoes01"
+    }
+  ],
+  "point_side": "r",
+  "point_dir": [
+    -0.6,
+    -0.7,
+    0.2
+  ],
+  "eye_colour": "brownlight",
+  "hair_tint": 2762272
+}

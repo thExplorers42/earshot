@@ -1,0 +1,153 @@
+{
+ "schema_version": 1,
+ "run_id": "20261207T182243Z-medium",
+ "frames_dir": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium",
+ "status": "complete",
+ "artifacts": [
+  {
+   "id": "preview_01_title",
+   "path": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium/preview_01_title.png",
+   "media_type": "image/png",
+   "source": "preview_panel",
+   "role": "progression",
+   "phase": "B2",
+   "scenario_id": null,
+   "at_seconds": 5.8,
+   "viewpoint": "default user view (yaw 0)",
+   "state": "Welcome mode choice: 'Hi! / Choose how you join the table.', buttons Show me speech / Guide me by sound; Maya ahead-left",
+   "width": 397,
+   "height": 640,
+   "sha256": "28038c7bb567bcd52da6a6e9b719837cf93567dde179999e05ea7d97d57ef61a",
+   "bytes": 188433,
+   "derived_from": [],
+   "sample_interval_seconds": null,
+   "playback_fps": null,
+   "limitations": [
+    "Still frame: no motion, fade or audio evidence; at_seconds approximate (\u00b10.5 s) from MCP call-log completion times; downsampled from 745\u00d71200 Preview capture."
+   ],
+   "capture_origin": "requested"
+  },
+  {
+   "id": "preview_02_captions_cue",
+   "path": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium/preview_02_captions_cue.png",
+   "media_type": "image/png",
+   "source": "preview_panel",
+   "role": "progression",
+   "phase": "B2",
+   "scenario_id": null,
+   "at_seconds": 13.2,
+   "viewpoint": "default user view (yaw 0)",
+   "state": "Captions profile: Leo speaking off-view; amber 'Leo \u2192 is speaking' cue; Missed that? / Show in Espa\u00f1ol",
+   "width": 397,
+   "height": 640,
+   "sha256": "fe934aa5331c60e28141bb0a240121b2c1b73a1257503724879221cf9bb98be7",
+   "bytes": 191847,
+   "derived_from": [],
+   "sample_interval_seconds": null,
+   "playback_fps": null,
+   "limitations": [
+    "Still frame: no motion, fade or audio evidence; at_seconds approximate (\u00b10.5 s) from MCP call-log completion times; downsampled from 745\u00d71200 Preview capture."
+   ],
+   "capture_origin": "requested"
+  },
+  {
+   "id": "preview_03_captions_leo",
+   "path": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium/preview_03_captions_leo.png",
+   "media_type": "image/png",
+   "source": "preview_panel",
+   "role": "primary",
+   "phase": "B2",
+   "scenario_id": null,
+   "at_seconds": 14.4,
+   "viewpoint": "preview camera yaw +45\u00b0 (toward Leo)",
+   "state": "Leo in view with waiting caption 'Leo \u00b7 line 1 of 5 \u2014 Hi! Sorry I'm late. Is this seat free?'; controls under it",
+   "width": 397,
+   "height": 640,
+   "sha256": "980042b2a400a847622416c667246928e483bbfc1e8f9fdbecc69f076cf2bd7c",
+   "bytes": 226385,
+   "derived_from": [],
+   "sample_interval_seconds": null,
+   "playback_fps": null,
+   "limitations": [
+    "Still frame: no motion, fade or audio evidence; at_seconds approximate (\u00b10.5 s) from MCP call-log completion times; downsampled from 745\u00d71200 Preview capture."
+   ],
+   "capture_origin": "requested"
+  },
+  {
+   "id": "preview_04_captions_later",
+   "path": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium/preview_04_captions_later.png",
+   "media_type": "image/png",
+   "source": "preview_panel",
+   "role": "progression",
+   "phase": "B2",
+   "scenario_id": null,
+   "at_seconds": 20.9,
+   "viewpoint": "default user view (yaw 0)",
+   "state": "Maya line 2 of 5 caption; Maya's pointing arm crosses the Show in Espa\u00f1ol button",
+   "width": 397,
+   "height": 640,
+   "sha256": "9ab92258c864aa66930ed4f2fe14a5bbbea54286386e12424e985f6ddb55a678",
+   "bytes": 192790,
+   "derived_from": [],
+   "sample_interval_seconds": null,
+   "playback_fps": null,
+   "limitations": [
+    "Still frame: no motion, fade or audio evidence; at_seconds approximate (\u00b10.5 s) from MCP call-log completion times; downsampled from 745\u00d71200 Preview capture."
+   ],
+   "capture_origin": "requested"
+  },
+  {
+   "id": "preview_05_guide_start",
+   "path": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium/preview_05_guide_start.png",
+   "media_type": "image/png",
+   "source": "preview_panel",
+   "role": "progression",
+   "phase": "B2",
+   "scenario_id": null,
+   "at_seconds": 59.9,
+   "viewpoint": "default user view (yaw 0)",
+   "state": "Guide profile: caf\u00e9 shifted ahead; 'Audio-first mode \u00b7 simulated scene understanding', 'Audio guide on. Walk toward the tone.', Stop guide button over table/Leo",
+   "width": 397,
+   "height": 640,
+   "sha256": "f300d5002e81eac35c509be28b033b9468e04f1f54a98e0baa234b941451bc74",
+   "bytes": 207883,
+   "derived_from": [],
+   "sample_interval_seconds": null,
+   "playback_fps": null,
+   "limitations": [
+    "Still frame: no motion, fade or audio evidence; at_seconds approximate (\u00b10.5 s) from MCP call-log completion times; downsampled from 745\u00d71200 Preview capture."
+   ],
+   "capture_origin": "requested"
+  },
+  {
+   "id": "preview_06_guide_later",
+   "path": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table/eval_frames/20261207T182243Z-medium/preview_06_guide_later.png",
+   "media_type": "image/png",
+   "source": "preview_panel",
+   "role": "progression",
+   "phase": "B2",
+   "scenario_id": null,
+   "at_seconds": 65.4,
+   "viewpoint": "default user view (yaw 0)",
+   "state": "Guide callout 'Your seat, 11 o'clock, three steps.'; no outline rings visible",
+   "width": 397,
+   "height": 640,
+   "sha256": "3020ae9fc55ccb424cf04a048cc3ddca1ab0812180eabdb8a3a9a0aaa27066d5",
+   "bytes": 207402,
+   "derived_from": [],
+   "sample_interval_seconds": null,
+   "playback_fps": null,
+   "limitations": [
+    "Still frame: no motion, fade or audio evidence; at_seconds approximate (\u00b10.5 s) from MCP call-log completion times; downsampled from 745\u00d71200 Preview capture."
+   ],
+   "capture_origin": "requested"
+  }
+ ],
+ "primary_artifact_ids": [
+  "preview_03_captions_leo"
+ ],
+ "limitations": [
+  "Six requested stills (caller-directed) exceed the medium one-overview-still budget.",
+  "Second sequence timestamps continue the first sequence's clock across a Preview refresh."
+ ]
+}

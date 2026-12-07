@@ -1,0 +1,379 @@
+- !<AssetImportMetadata/81aeeaf3-663b-4598-aca7-dce5b059a882>
+  ImportedAssetIds:
+    .hidden/croissant: !<reference> 808e1228-e3ed-44a2-8fa3-64bc785f7c98
+    119f592a950e3e63: !<reference> c2fed1c8-320a-4430-a3e1-59bdbea0db13
+    1441fca8cbb10a97: !<reference> d28d0490-5bff-4a23-b1be-2940de108298
+    1fdcd36c240aee46: !<reference> 0562678d-2d03-47d7-bcc6-fc5c3987751c
+    256209e7e9d022e9: !<reference> 5443f7e6-077a-462e-a8ef-9802fc2fae15
+    26ba073d67b9d0dd: !<reference> 0441fc26-77e8-40eb-8507-1097de9e1e7d
+    28afa8a6f9c46184: !<reference> 59585b11-8437-4a57-b83e-59f845b5595d
+    2cf50ed35b0dfb56: !<reference> 3d5baabb-62a0-4749-a991-28745beb75d4
+    583d7ee91667ed08: !<reference> b92d8f6d-ec51-4249-ba99-26402709199e
+    657c264db4d38ac9: !<reference> d5de1deb-aedc-4656-98ce-6f847dd0a3ed
+    7c916d18802024ed: !<reference> b29f3d42-002e-4441-bf6f-340f6df7bbd6
+    88ab437fd121cc69: !<reference> e4736e9b-0c53-462a-92e2-3a1b1ff6693f
+    97c131f9338273cf: !<reference> c3905034-e727-4646-92f6-2e7e1bbbba19
+    9ac600428df2597b: !<reference> e7f26850-3ff6-40c0-86fd-38a44ebec7d8
+    9d73d3d9068ce5b1: !<reference> c9c024cc-b60d-4669-97bd-7b4b6fbeb13e
+    Materials/croissant: !<reference> f529071e-c8b9-4329-93d8-9b7232932374
+    Materials/croissant|croissant|GraphPassInfo: !<reference> 9cf57d63-8ebc-4a4b-a901-29d00467d61d
+    Materials/round_wooden_table_02: !<reference> ea2b43d3-60b6-4250-bde5-ea0886941665
+    Materials/round_wooden_table_02|round_wooden_table_02|GraphPassInfo: !<reference> 1f855c70-bd73-4c8c-848c-57574dbc9cf9
+    Materials/tea_set_01: !<reference> 4dc0b024-52f2-43a3-b18d-da1f97f25249
+    Materials/tea_set_01|tea_set_01|GraphPassInfo: !<reference> 8d99773e-358f-4b23-96c7-31599be9b992
+    Meshes/Circle.002: !<reference> eb58c48c-37aa-4186-a5ff-7c2c0738182a
+    Meshes/Circle.003: !<reference> 59b5be22-9f92-430b-9001-2851cf95d3c4
+    Meshes/Circle.012: !<reference> 2f0a5734-569d-491e-ad8c-339c90303c2f
+    Meshes/Circle.022: !<reference> 126ed283-7a35-4a89-bfe7-0d52e5252334
+    Meshes/Circle.023: !<reference> 4a426479-ae49-4df0-80de-ea8b82c2edb4
+    Meshes/Croissant_croissant_10M_textured.001: !<reference> 2bbfca8f-1a10-4970-80e8-e7076a6d6dbc
+    Meshes/Plane.006: !<reference> ae7e958a-12e6-4ee7-8978-5565c91c984d
+    Scene: !<reference> c02dc198-164f-4b2b-95a6-25f07c8a3881
+    Textures/croissant_arm_1k: !<reference> 6746a6ab-a004-4e83-9437-3554ffa4337e
+    Textures/croissant_diff_1k: !<reference> 8a7c560d-4004-40db-9fbe-358e144a3ab8
+    Textures/croissant_nor_gl_1k: !<reference> 0bb64c02-53a3-4900-be7d-465881b2dcf2
+    Textures/round_wooden_table_02_arm_1k: !<reference> 1a57c945-f6c7-43a7-88ce-5089bbc13f38
+    Textures/round_wooden_table_02_diff_1k: !<reference> 7b000428-9d3c-4c17-a637-2492f80538f9
+    Textures/round_wooden_table_02_nor_gl_1k: !<reference> 6af90cec-ed8a-4032-bd13-a24297293b8a
+    Textures/tea_set_01_arm_1k: !<reference> 70829cb7-55fb-4b2f-95de-6fda91447e7f
+    Textures/tea_set_01_diff_1k: !<reference> 2b5c7f76-df4a-4ea2-9a11-0088fc6ac1f2
+    Textures/tea_set_01_nor_gl_1k: !<reference> c0f9b9dd-f46a-4c3f-95ad-e2b093ab6e98
+    b22d2ccbdb183153: !<reference> b4c1da75-ba77-46d3-8317-0eb336e3b443
+    b8d6a26e1ee7dd23: !<reference> c8871ae8-ccdc-472b-9da1-54f0f8ed305e
+    fbbbb1e7842721a7: !<reference> abfdd968-ed0d-4ae6-8523-66951cccbd9f
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> c02dc198-164f-4b2b-95a6-25f07c8a3881
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 38beb2d6-4f9f-401c-8861-723adc7ac4b9
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/0441fc26-77e8-40eb-7af8-ef682161e182>
+  PrefabRemaps:
+    []
+  Name: CafeTable
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e4736e9b-0c53-462a-6d1d-c5e4e00996c0
+  Components:
+    []
+- !<RenderMeshVisual/0562678d-2d03-47d7-4339-03a3c6788ae3>
+  PrefabRemaps:
+    []
+  Name: Croissant_croissant_10M_textured.001
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f529071e-c8b9-4329-93d8-9b7232932374
+  Mesh: !<reference> 2bbfca8f-1a10-4970-80e8-e7076a6d6dbc
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/38beb2d6-4f9f-401c-8861-723adc7ac4b9>
+  Prototype: !<ObjectOwner/a468cd0f-5035-4605-a961-c1e001ccbea4>
+    PackagePath: ""
+    objects:
+      - !<own> 0441fc26-77e8-40eb-7af8-ef682161e182
+- !<SceneObject/3d5baabb-62a0-4749-566e-d78ba4148a2b>
+  PrefabRemaps:
+    []
+  Name: tea_set_01_saucer_circular_03
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.553372, y: 0.746727, z: -0.468654}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5443f7e6-077a-462e-5710-67fd03d051ea
+- !<RenderMeshVisual/5443f7e6-077a-462e-5710-67fd03d051ea>
+  PrefabRemaps:
+    []
+  Name: Circle.022
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4dc0b024-52f2-43a3-b18d-da1f97f25249
+  Mesh: !<reference> 126ed283-7a35-4a89-bfe7-0d52e5252334
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/59585b11-8437-4a57-47c1-a607ba4aa6a2>
+  PrefabRemaps:
+    []
+  Name: Plane.006
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ea2b43d3-60b6-4250-bde5-ea0886941665
+  Mesh: !<reference> ae7e958a-12e6-4ee7-8978-5565c91c984d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/abfdd968-ed0d-4ae6-7adc-996ae3334260>
+  PrefabRemaps:
+    []
+  Name: Circle.023
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4dc0b024-52f2-43a3-b18d-da1f97f25249
+  Mesh: !<reference> 4a426479-ae49-4df0-80de-ea8b82c2edb4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b29f3d42-002e-4441-4090-cbf092084429>
+  PrefabRemaps:
+    []
+  Name: tea_set_01_saucer_circular_04
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.393372, y: 0.746727, z: 0.081346}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b92d8f6d-ec51-4249-4566-d9bfd8f6e661
+- !<SceneObject/b4c1da75-ba77-46d3-7ce8-f14cc91c4bbc>
+  PrefabRemaps:
+    []
+  Name: croissant
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.122083, y: 0.759060, z: 0.025455}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0562678d-2d03-47d7-4339-03a3c6788ae3
+- !<RenderMeshVisual/b92d8f6d-ec51-4249-4566-d9bfd8f6e661>
+  PrefabRemaps:
+    []
+  Name: Circle.002
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4dc0b024-52f2-43a3-b18d-da1f97f25249
+  Mesh: !<reference> eb58c48c-37aa-4186-a5ff-7c2c0738182a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c2fed1c8-320a-4430-5c1e-a642415f24ec>
+  PrefabRemaps:
+    []
+  Name: tea_set_01_cup_small_02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.643372, y: 0.749641, z: 0.318323}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e7f26850-3ff6-40c0-7902-c75bb1413827
+- !<SceneObject/c3905034-e727-4646-6d09-d181e44445e6>
+  PrefabRemaps:
+    []
+  Name: round_wooden_table_02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 59585b11-8437-4a57-47c1-a607ba4aa6a2
+- !<RenderMeshVisual/c8871ae8-ccdc-472b-625e-ab0f0712cfa1>
+  PrefabRemaps:
+    []
+  Name: Circle.012
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4dc0b024-52f2-43a3-b18d-da1f97f25249
+  Mesh: !<reference> 2f0a5734-569d-491e-ad8c-339c90303c2f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c9c024cc-b60d-4669-6842-84b490414ec1>
+  PrefabRemaps:
+    []
+  Name: tea_set_01_cup_small_01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.303372, y: 0.749641, z: -0.231677}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c8871ae8-ccdc-472b-625e-ab0f0712cfa1
+- !<SceneObject/d28d0490-5bff-4a23-4e41-d6bf21ef7d67>
+  PrefabRemaps:
+    []
+  Name: tea_set_01_plate_large_circular_03
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.216628, y: 0.746859, z: -0.168654}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> abfdd968-ed0d-4ae6-7adc-996ae3334260
+- !<SceneObject/d5de1deb-aedc-4656-6731-907b822f5c12>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b4c1da75-ba77-46d3-7ce8-f14cc91c4bbc
+    - !<own> c3905034-e727-4646-6d09-d181e44445e6
+    - !<own> c9c024cc-b60d-4669-6842-84b490414ec1
+    - !<own> c2fed1c8-320a-4430-5c1e-a642415f24ec
+    - !<own> d28d0490-5bff-4a23-4e41-d6bf21ef7d67
+    - !<own> 3d5baabb-62a0-4749-566e-d78ba4148a2b
+    - !<own> b29f3d42-002e-4441-4090-cbf092084429
+  Components:
+    []
+- !<SceneObject/e4736e9b-0c53-462a-6d1d-c5e4e00996c0>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d5de1deb-aedc-4656-6731-907b822f5c12
+  Components:
+    []
+- !<RenderMeshVisual/e7f26850-3ff6-40c0-7902-c75bb1413827>
+  PrefabRemaps:
+    []
+  Name: Circle.003
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4dc0b024-52f2-43a3-b18d-da1f97f25249
+  Mesh: !<reference> 59b5be22-9f92-430b-9001-2851cf95d3c4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

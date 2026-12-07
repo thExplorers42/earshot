@@ -1,0 +1,135 @@
+- !<AssetImportMetadata/4cef71b5-f3ee-4d5c-bd91-87abadd67d22>
+  ImportedAssetIds:
+    .hidden/gallinera_chair: !<reference> d2db3a9c-4251-4215-9f47-3465fdf1f216
+    26ba073d67b9d0dd: !<reference> cd56f3b1-b05a-4f58-8557-112622d4e568
+    657c264db4d38ac9: !<reference> 18bbf852-cbbd-40fc-978c-74cf13d9193c
+    6b9f97c4adbd3995: !<reference> bbb9faa1-0574-4a09-87c3-903c236a7811
+    88ab437fd121cc69: !<reference> c36d2047-3d65-4540-9108-7dce062b376b
+    Materials/gallinera_chair: !<reference> 12300704-0c17-40a8-899f-03c1fdda6b44
+    Materials/gallinera_chair|gallinera_chair|GraphPassInfo: !<reference> af3b4641-7eff-4edd-be09-6e2e6e43ac66
+    Meshes/Cube.021: !<reference> ed2f6592-2c4d-4642-99b7-0059eee176c3
+    Scene: !<reference> 1be55fd0-9733-4d52-af67-fdf61e288eed
+    Textures/gallinera_chair_arm_1k: !<reference> 50a911d9-5afd-49b7-b76f-53dff654ac23
+    Textures/gallinera_chair_diff_1k: !<reference> 642f5858-9214-4857-a9c6-7fb3ff0c4950
+    Textures/gallinera_chair_nor_gl_1k: !<reference> 8e7b8e5b-12f3-42df-a99d-19532effd5fc
+    b8b21d4983aa524e: !<reference> 451351e1-527a-4e19-b314-cabf57facb37
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 1be55fd0-9733-4d52-af67-fdf61e288eed
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> a018af58-0033-4cd6-b014-43f53a40acc3
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/18bbf852-cbbd-40fc-6873-8b30ec26e6c3>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bbb9faa1-0574-4a09-783c-6fc3dc9587ee
+  Components:
+    []
+- !<RenderMeshVisual/451351e1-527a-4e19-4ceb-3540a80534c8>
+  PrefabRemaps:
+    []
+  Name: Cube.021
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 12300704-0c17-40a8-899f-03c1fdda6b44
+  Mesh: !<reference> ed2f6592-2c4d-4642-99b7-0059eee176c3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/a018af58-0033-4cd6-b014-43f53a40acc3>
+  Prototype: !<ObjectOwner/adb0c803-4e8c-409d-95ae-2745c96332ef>
+    PackagePath: ""
+    objects:
+      - !<own> cd56f3b1-b05a-4f58-7aa8-eed9dd2b1a97
+- !<SceneObject/bbb9faa1-0574-4a09-783c-6fc3dc9587ee>
+  PrefabRemaps:
+    []
+  Name: gallinera_chair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000328, y: 0.000108, z: 0.036349}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 451351e1-527a-4e19-4ceb-3540a80534c8
+- !<SceneObject/c36d2047-3d65-4540-6ef7-8231f9d4c894>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 18bbf852-cbbd-40fc-6873-8b30ec26e6c3
+  Components:
+    []
+- !<SceneObject/cd56f3b1-b05a-4f58-7aa8-eed9dd2b1a97>
+  PrefabRemaps:
+    []
+  Name: CafeChair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c36d2047-3d65-4540-6ef7-8231f9d4c894
+  Components:
+    []

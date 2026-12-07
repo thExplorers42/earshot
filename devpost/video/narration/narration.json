@@ -1,0 +1,89 @@
+{
+  "model": "gpt-4o-mini-tts (Azure AI Foundry)",
+  "voice": "ballad",
+  "instructions": "Warm, calm, unhurried documentary narrator. Speak slowly and gently, mid-low pitch, conversational and close to the microphone, like telling a friend a quiet story. Natural pauses at commas and full stops. No excitement, no salesy tone.",
+  "processing": "leading/trailing silence trimmed (-45 dB), 48 kHz mp3 192k; untrimmed originals in raw/",
+  "lines": [
+    {
+      "line": 1,
+      "file": "vo_01.mp3",
+      "text": "Your friends are somewhere across this café. A cane finds the chair when you hit it. A map stops at the door.",
+      "duration_s": 7.99,
+      "raw_duration_s": 8.81,
+      "voice": "ballad",
+      "script_slot": "0:08"
+    },
+    {
+      "line": 2,
+      "file": "vo_02.mp3",
+      "text": "What you need is where things are, from where you stand.",
+      "duration_s": 4.18,
+      "raw_duration_s": 5.26,
+      "voice": "ballad",
+      "script_slot": "0:22"
+    },
+    {
+      "line": 3,
+      "file": "vo_03.mp3",
+      "text": "Seated. No one had to get up and fetch her.",
+      "duration_s": 3.73,
+      "raw_duration_s": 4.01,
+      "voice": "ballad",
+      "script_slot": "0:58"
+    },
+    {
+      "line": 4,
+      "file": "vo_04.mp3",
+      "text": "Same Lens, same table. Her friend can't hear the room. She reads lips.",
+      "duration_s": 6.7,
+      "raw_duration_s": 7.32,
+      "voice": "ballad",
+      "script_slot": "1:06"
+    },
+    {
+      "line": 5,
+      "file": "vo_05.mp3",
+      "text": "The hardest part isn't missing a word. It's missing that someone is talking to you at all.",
+      "duration_s": 6.14,
+      "raw_duration_s": 6.31,
+      "voice": "ballad",
+      "script_slot": "1:18"
+    },
+    {
+      "line": 6,
+      "file": "vo_06.mp3",
+      "text": "The words sit with the person who said them.",
+      "duration_s": 3.0,
+      "raw_duration_s": 3.77,
+      "voice": "ballad",
+      "script_slot": "1:40"
+    },
+    {
+      "line": 7,
+      "file": "vo_07.mp3",
+      "text": "Looked away? One pinch, and the table waits while you catch up.",
+      "duration_s": 5.38,
+      "raw_duration_s": 6.0,
+      "voice": "ballad",
+      "script_slot": "1:52"
+    },
+    {
+      "line": 8,
+      "file": "vo_08.mp3",
+      "text": "In your language, in the same place.",
+      "duration_s": 3.29,
+      "raw_duration_s": 3.65,
+      "voice": "ballad",
+      "script_slot": "2:04"
+    },
+    {
+      "line": 9,
+      "file": "vo_09.mp3",
+      "text": "Same table. Same conversation.",
+      "duration_s": 2.91,
+      "raw_duration_s": 3.12,
+      "voice": "ballad",
+      "script_slot": "2:15"
+    }
+  ]
+}

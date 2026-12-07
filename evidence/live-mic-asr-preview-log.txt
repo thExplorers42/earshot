@@ -1,0 +1,17 @@
+# Live mic (preview) attempt with LensStudio:AsrModule — Lens Studio 5.25.1, Preview 1, pid 86702
+# 21:59 lines: REAL attempt. Live mode started, and a test phrase was played through the Mac speaker with 'say'.
+#   The ASR service refused auth: Lens Studio requires a My Lenses login for VoiceML/ASR in Preview. No transcript was produced.
+# 22:04 lines: LEAF scenario across_live_mic. Partial/final text and the error come from LeafVoiceInteractor (SIMULATED ASR results), not from the mic.
+
+I 21:59:32.026 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:437] AcrossTheTable live ASR started
+E 21:59:32.033 Login to My Lenses is required for testing of the VoiceML API in the Preview panel.
+E 21:59:32.033 [AsrTranscriberLancelot] fetch token uri response failed with status code 401
+E 21:59:36.023 [AsrTranscriberLancelot] All 8 auth token fetch attempts failed
+E 21:59:36.026 [speech::transcribe::grpc::GrpcTranscribeClientImpl] Failed to fetch auth token.
+E 21:59:36.033 [AsrTranscriberLancelot] startListening failed with result code 3
+I 21:59:36.095 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:433] AcrossTheTable live ASR error: not signed in
+I 22:04:52.192 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:446] AcrossTheTable live ASR started
+I 22:04:53.086 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:437] AcrossTheTable live ASR partial: Is this
+I 22:04:53.311 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:437] AcrossTheTable live ASR final: Is this seat free?
+I 22:04:53.421 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:442] AcrossTheTable live ASR error: not signed in
+I 22:04:53.862 [Preview 1] [Assets/Scripts/AcrossTheTable.ts:463] AcrossTheTable live ASR stopped

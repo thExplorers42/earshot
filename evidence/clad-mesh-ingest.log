@@ -1,0 +1,690 @@
+== Maya 2026-12-07T17:38:48Z
+--- ORIENT-META: none (uncanonicalized — detect + bake before use) ---
+--- SHAPE: sorted_cm=[42.7, 101.2, 166.9], flatness=0.256, mid_ratio=0.606, flat=false, sliver=false ---
+
+=== Maya.glb ===
+GLB Version: 2, Total Size: 4131.1 KB
+Asset: Khronos glTF Blender I/O v5.2.41
+
+Mesh 0: "base"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 8434
+    Bounding Box: min=[-0.506, 0.741, -0.035] max=[0.506, 1.650, 0.310]
+    Size: [1.012, 0.909, 0.346]
+    Normals: 8434 (all unit-length)
+    UVs: 8434 (all in [0,1])
+    Indices: 46236 (15412 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.2541
+    Triangle area range: [0.000000, 0.0003] (ratio: 3035.0x)
+    Degenerate triangles: 0
+    Angle range: [3.0°, 167.7°]
+    Vertex/triangle ratio: 0.55 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.5 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.body"
+      Metallic: 0
+      Roughness: 0.550000011920929
+      Has base color texture
+
+Mesh 1: "shoes02"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 588
+    Bounding Box: min=[-0.235, -0.011, -0.029] max=[0.235, 0.227, 0.211]
+    Size: [0.471, 0.238, 0.240]
+    Normals: 588 (all unit-length)
+    UVs: 588 (all in [0,1])
+    Indices: 2757 (919 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.2306
+    Triangle area range: [0.000018, 0.0017] (ratio: 91.6x)
+    Degenerate triangles: 0
+    Angle range: [1.9°, 175.2°]
+    Vertex/triangle ratio: 0.64 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.7 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.shoes02"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 2: "sweater_fisherman"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 2386
+    Bounding Box: min=[-0.460, 0.861, -0.091] max=[0.460, 1.416, 0.186]
+    Size: [0.919, 0.555, 0.277]
+    Normals: 2386 (all unit-length)
+    UVs: 2386 (all in [0,1])
+    Indices: 12492 (4164 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.7021
+    Triangle area range: [0.000003, 0.0010] (ratio: 325.0x)
+    Degenerate triangles: 0
+    Angle range: [0.7°, 166.6°]
+    Vertex/triangle ratio: 0.57 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.2 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.toigo_fisherman_sweater"
+      Base color: [0.8713670969009399, 0.7454041838645935, 0.5149176716804504, 1]
+      Metallic: 0
+      Roughness: 0.8500000238418579
+
+Mesh 3: "pants_wool"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 1540
+    Bounding Box: min=[-0.223, 0.063, -0.113] max=[0.223, 1.008, 0.152]
+    Size: [0.445, 0.945, 0.265]
+    Normals: 1540 (all unit-length)
+    UVs: 1540 (all in [0,1])
+    Indices: 8022 (2674 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.9006
+    Triangle area range: [0.000003, 0.0014] (ratio: 499.8x)
+    Degenerate triangles: 5
+    Angle range: [0.4°, 162.2°]
+    Vertex/triangle ratio: 0.58 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.2 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.toigo_wool_pants"
+      Base color: [0.18447498977184296, 0.22696587443351746, 0.1946178376674652, 1]
+      Metallic: 0
+      Roughness: 0.8500000238418579
+
+Mesh 4: "eyebrow010"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 124
+    Bounding Box: min=[-0.055, 1.546, 0.131] max=[0.055, 1.560, 0.157]
+    Size: [0.109, 0.014, 0.026]
+    Normals: 124 (all unit-length)
+    UVs: 124 (all in [0,1])
+    Indices: 576 (192 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0010
+    Triangle area range: [0.000000, 0.0000] (ratio: 55.2x)
+    Degenerate triangles: 0
+    Angle range: [5.4°, 146.8°]
+    Vertex/triangle ratio: 0.65 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.6 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.eyebrow010"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 5: "eyelashes01"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 250
+    Bounding Box: min=[-0.048, 1.533, 0.138] max=[0.048, 1.548, 0.150]
+    Size: [0.097, 0.015, 0.012]
+    Normals: 250 (all unit-length)
+    UVs: 250 (all in [0,1])
+    Indices: 1104 (368 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0008
+    Triangle area range: [0.000000, 0.0000] (ratio: 19.6x)
+    Degenerate triangles: 0
+    Angle range: [9.2°, 132.7°]
+    Vertex/triangle ratio: 0.68 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.4 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.eyelashes01"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 6: "high-poly"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 552
+    Bounding Box: min=[-0.045, 1.527, 0.123] max=[0.045, 1.556, 0.143]
+    Size: [0.091, 0.029, 0.020]
+    Normals: 552 (all unit-length)
+    UVs: 552 (all in [0,1])
+    Indices: 3180 (1060 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0039
+    Triangle area range: [0.000000, 0.0000] (ratio: 79.3x)
+    Degenerate triangles: 0
+    Angle range: [19.2°, 125.7°]
+    Vertex/triangle ratio: 0.52 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "eyes"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 7: "ponytail01"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 3902
+    Bounding Box: min=[-0.078, 1.279, -0.116] max=[0.077, 1.658, 0.141]
+    Size: [0.155, 0.378, 0.258]
+    Normals: 3902 (all unit-length)
+    UVs: 3902 (all in [0,1])
+    Indices: 16056 (5352 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.1730
+    Triangle area range: [0.000000, 0.0003] (ratio: 715.0x)
+    Degenerate triangles: 0
+    Angle range: [0.2°, 177.2°]
+    Vertex/triangle ratio: 0.73 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.1 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.ponytail01"
+      Base color: [0.10702310502529144, 0.06480326503515244, 0.04817182570695877, 1]
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 8: "teeth_base"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 1233
+    Bounding Box: min=[-0.030, 1.445, 0.076] max=[0.031, 1.494, 0.147]
+    Size: [0.061, 0.049, 0.071]
+    Normals: 1233 (all unit-length)
+    UVs: 1233 (all in [0,1])
+    Indices: 4269 (1423 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0166
+    Triangle area range: [0.000001, 0.0001] (ratio: 146.0x)
+    Degenerate triangles: 0
+    Angle range: [3.5°, 172.1°]
+    Vertex/triangle ratio: 0.87 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 3.5 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.teeth_base"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+--- TOTALS ---
+Total meshes: 9
+Total vertices: 19009
+Total triangles: 31564
+Geometry size estimate: 779.0 KB
+
+Scene nodes: 63
+Textures: 7
+Images: 7
+  image/png: 1165.2 KB
+  image/png: 411.0 KB
+  image/png: 21.7 KB
+  image/png: 41.2 KB
+  image/png: 241.0 KB
+  image/png: 386.0 KB
+  image/png: 94.4 KB
+== Leo 2026-12-07T17:38:49Z
+--- ORIENT-META: none (uncanonicalized — detect + bake before use) ---
+--- SHAPE: sorted_cm=[51.4, 119.8, 181.9], flatness=0.283, mid_ratio=0.658, flat=false, sliver=false ---
+
+=== Leo.glb ===
+GLB Version: 2, Total Size: 4179.1 KB
+Asset: Khronos glTF Blender I/O v5.2.41
+
+Mesh 0: "base"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 9000
+    Bounding Box: min=[-0.599, 0.966, -0.048] max=[0.599, 1.800, 0.399]
+    Size: [1.198, 0.834, 0.448]
+    Normals: 9000 (all unit-length)
+    UVs: 9000 (all in [0,1])
+    Indices: 49596 (16532 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.4638
+    Triangle area range: [0.000000, 0.0003] (ratio: 6040.8x)
+    Degenerate triangles: 0
+    Angle range: [3.6°, 162.9°]
+    Vertex/triangle ratio: 0.54 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.5 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.body"
+      Metallic: 0
+      Roughness: 0.550000011920929
+      Has base color texture
+
+Mesh 1: "cargo_pants"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 232
+    Bounding Box: min=[-0.284, 0.039, -0.113] max=[0.284, 1.059, 0.144]
+    Size: [0.568, 1.020, 0.257]
+    Normals: 232 (all unit-length)
+    UVs: 232 (all in [0,1])
+    Indices: 1176 (392 triangles)
+    --- Triangle Quality ---
+    Total surface area: 1.0414
+    Triangle area range: [0.000192, 0.0083] (ratio: 43.0x)
+    Degenerate triangles: 0
+    Angle range: [2.8°, 154.7°]
+    Vertex/triangle ratio: 0.59 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.1 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.cortu_cargo_pants"
+      Base color: [0.47353148460388184, 0.3915724754333496, 0.17464740574359894, 1]
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has normal map
+
+Mesh 2: "Polo_t-shirt"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 2349
+    Bounding Box: min=[-0.366, 0.926, -0.115] max=[0.366, 1.561, 0.166]
+    Size: [0.731, 0.635, 0.281]
+    Normals: 2349 (all unit-length)
+    UVs: 2349 (all in [0,1])
+    Indices: 12318 (4106 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.7923
+    Triangle area range: [0.000000, 0.0013] (ratio: 10596.8x)
+    Degenerate triangles: 0
+    Angle range: [0.6°, 172.3°]
+    Vertex/triangle ratio: 0.57 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.2 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.namuhekam_male_polo_shirt"
+      Base color: [0.2622506618499756, 0.5271151065826416, 0.6307571530342102, 1]
+      Metallic: 0
+      Roughness: 0.8500000238418579
+
+Mesh 3: "shoes01"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 624
+    Bounding Box: min=[-0.268, -0.003, -0.059] max=[0.268, 0.227, 0.223]
+    Size: [0.536, 0.230, 0.282]
+    Normals: 624 (all unit-length)
+    UVs: 624 (all in [0,1])
+    Indices: 2988 (996 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.2847
+    Triangle area range: [0.000008, 0.0032] (ratio: 415.0x)
+    Degenerate triangles: 0
+    Angle range: [0.9°, 178.1°]
+    Vertex/triangle ratio: 0.63 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.shoes01"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+      Has normal map
+
+Mesh 4: "eyebrow004"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 124
+    Bounding Box: min=[-0.058, 1.693, 0.127] max=[0.058, 1.706, 0.154]
+    Size: [0.116, 0.013, 0.027]
+    Normals: 124 (all unit-length)
+    UVs: 124 (all in [0,1])
+    Indices: 576 (192 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0008
+    Triangle area range: [0.000000, 0.0000] (ratio: 44.0x)
+    Degenerate triangles: 0
+    Angle range: [3.4°, 148.5°]
+    Vertex/triangle ratio: 0.65 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.6 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.eyebrow004"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 5: "eyelashes01"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 250
+    Bounding Box: min=[-0.049, 1.681, 0.135] max=[0.049, 1.695, 0.149]
+    Size: [0.098, 0.014, 0.015]
+    Normals: 250 (all unit-length)
+    UVs: 250 (all in [0,1])
+    Indices: 1104 (368 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0008
+    Triangle area range: [0.000000, 0.0000] (ratio: 20.9x)
+    Degenerate triangles: 0
+    Angle range: [8.8°, 146.8°]
+    Vertex/triangle ratio: 0.68 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 4.4 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.eyelashes01"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 6: "high-poly"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 552
+    Bounding Box: min=[-0.045, 1.676, 0.121] max=[0.045, 1.705, 0.144]
+    Size: [0.089, 0.029, 0.023]
+    Normals: 552 (all unit-length)
+    UVs: 552 (all in [0,1])
+    Indices: 3180 (1060 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0040
+    Triangle area range: [0.000000, 0.0000] (ratio: 84.5x)
+    Degenerate triangles: 0
+    Angle range: [18.9°, 126.2°]
+    Vertex/triangle ratio: 0.52 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "eyes"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 7: "short02"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 1794
+    Bounding Box: min=[-0.090, 1.607, -0.050] max=[0.085, 1.816, 0.167]
+    Size: [0.175, 0.209, 0.217]
+    Normals: 1794 (all unit-length)
+    UVs: 1794 (all in [0,1])
+    Indices: 10032 (3344 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0958
+    Triangle area range: [0.000001, 0.0002] (ratio: 311.8x)
+    Degenerate triangles: 0
+    Angle range: [1.2°, 170.4°]
+    Vertex/triangle ratio: 0.54 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.6 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.short02"
+      Base color: [0.023153366521000862, 0.019382361322641373, 0.014443843625485897, 1]
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+Mesh 8: "teeth_base"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0, JOINTS_0, WEIGHTS_0
+    Vertices: 1236
+    Bounding Box: min=[-0.029, 1.588, 0.078] max=[0.029, 1.638, 0.153]
+    Size: [0.058, 0.050, 0.075]
+    Normals: 1236 (all unit-length)
+    UVs: 1236 (all in [0,1])
+    Indices: 4269 (1423 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0169
+    Triangle area range: [0.000001, 0.0001] (ratio: 131.5x)
+    Degenerate triangles: 0
+    Angle range: [3.4°, 170.4°]
+    Vertex/triangle ratio: 0.87 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 3.5 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "body.teeth_base"
+      Metallic: 0
+      Roughness: 0.8500000238418579
+      Has base color texture
+
+--- TOTALS ---
+Total meshes: 9
+Total vertices: 16161
+Total triangles: 28413
+Geometry size estimate: 671.5 KB
+
+Scene nodes: 63
+Textures: 9
+Images: 9
+  image/png: 941.2 KB
+  image/png: 272.0 KB
+  image/png: 323.9 KB
+  image/png: 348.6 KB
+  image/png: 28.7 KB
+  image/png: 41.2 KB
+  image/png: 258.1 KB
+  image/png: 262.9 KB
+  image/png: 94.4 KB
+== CafeTable 2026-12-07T17:38:49Z
+--- ORIENT-META: none (uncanonicalized — detect + bake before use) ---
+--- SHAPE: sorted_cm=[79.6, 79.6, 82.0], flatness=0.971, mid_ratio=0.971, flat=false, sliver=false ---
+
+=== CafeTable.glb ===
+GLB Version: 2, Total Size: 5268.8 KB
+Asset: Khronos glTF Blender I/O v5.2.41
+
+Mesh 0: "Croissant_croissant_10M_textured.001"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 1031
+    Bounding Box: min=[-0.102, -0.001, -0.032] max=[0.098, 0.061, 0.043]
+    Size: [0.200, 0.062, 0.076]
+    Normals: 1031 (all unit-length)
+    UVs: 1031 (all in [0,1])
+    Indices: 5970 (1990 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0354
+    Triangle area range: [0.000003, 0.0001] (ratio: 25.6x)
+    Degenerate triangles: 0
+    Angle range: [4.8°, 168.9°]
+    Vertex/triangle ratio: 0.52 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "croissant"
+      Metallic: 0
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+Mesh 1: "Plane.006"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 3472
+    Bounding Box: min=[-0.398, -0.000, -0.398] max=[0.398, 0.746, 0.398]
+    Size: [0.796, 0.746, 0.796]
+    Normals: 3472 (all unit-length)
+    UVs: 3472 (all in [0,1])
+    Indices: 12762 (4254 triangles)
+    --- Triangle Quality ---
+    Total surface area: 2.4234
+    Triangle area range: [0.000002, 0.0593] (ratio: 38823.6x)
+    Degenerate triangles: 0
+    Angle range: [0.3°, 160.2°]
+    Vertex/triangle ratio: 0.82 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 3.7 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "round_wooden_table_02"
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+Mesh 2: "Circle.012"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 2328
+    Bounding Box: min=[0.100, 0.002, -0.018] max=[0.207, 0.070, 0.115]
+    Size: [0.107, 0.067, 0.133]
+    Normals: 2328 (all unit-length)
+    UVs: 2328 (all in [0,1])
+    Indices: 12468 (4156 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0410
+    Triangle area range: [0.000000, 0.0000] (ratio: 211.0x)
+    Degenerate triangles: 0
+    Angle range: [2.5°, 146.5°]
+    Vertex/triangle ratio: 0.56 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.4 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "tea_set_01"
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+Mesh 3: "Circle.003"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 2328
+    Bounding Box: min=[0.350, 0.002, -0.018] max=[0.457, 0.070, 0.115]
+    Size: [0.107, 0.067, 0.133]
+    Normals: 2328 (all unit-length)
+    UVs: 2328 (all in [0,1])
+    Indices: 12468 (4156 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0410
+    Triangle area range: [0.000000, 0.0000] (ratio: 211.0x)
+    Degenerate triangles: 0
+    Angle range: [2.5°, 146.5°]
+    Vertex/triangle ratio: 0.56 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.4 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "tea_set_01"
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+Mesh 4: "Circle.023"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 1634
+    Bounding Box: min=[-0.190, -0.001, -0.282] max=[-0.003, 0.017, -0.095]
+    Size: [0.188, 0.018, 0.188]
+    Normals: 1634 (all unit-length)
+    UVs: 1634 (all in [0,1])
+    Indices: 9504 (3168 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0572
+    Triangle area range: [0.000001, 0.0001] (ratio: 150.4x)
+    Degenerate triangles: 0
+    Angle range: [3.1°, 93.8°]
+    Vertex/triangle ratio: 0.52 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "tea_set_01"
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+Mesh 5: "Circle.022"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 1490
+    Bounding Box: min=[0.329, -0.001, -0.263] max=[0.478, 0.015, -0.114]
+    Size: [0.149, 0.016, 0.149]
+    Normals: 1490 (all unit-length)
+    UVs: 1490 (all in [0,1])
+    Indices: 8640 (2880 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0367
+    Triangle area range: [0.000000, 0.0001] (ratio: 175.4x)
+    Degenerate triangles: 0
+    Angle range: [2.9°, 93.8°]
+    Vertex/triangle ratio: 0.52 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "tea_set_01"
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+Mesh 6: "Circle.002"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 1490
+    Bounding Box: min=[0.079, -0.001, -0.263] max=[0.228, 0.015, -0.114]
+    Size: [0.149, 0.016, 0.149]
+    Normals: 1490 (all unit-length)
+    UVs: 1490 (all in [0,1])
+    Indices: 8640 (2880 triangles)
+    --- Triangle Quality ---
+    Total surface area: 0.0367
+    Triangle area range: [0.000000, 0.0001] (ratio: 175.4x)
+    Degenerate triangles: 0
+    Angle range: [2.9°, 93.8°]
+    Vertex/triangle ratio: 0.52 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 5.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "tea_set_01"
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+--- TOTALS ---
+Total meshes: 7
+Total vertices: 13773
+Total triangles: 23484
+Geometry size estimate: 568.0 KB
+
+Scene nodes: 7
+Textures: 9
+Images: 9
+  image/jpeg: 825.1 KB
+  image/jpeg: 560.5 KB
+  image/jpeg: 617.5 KB
+  image/jpeg: 620.7 KB
+  image/jpeg: 113.1 KB
+  image/jpeg: 661.5 KB
+  image/jpeg: 249.6 KB
+  image/jpeg: 497.7 KB
+  image/jpeg: 546.6 KB
+== CafeChair 2026-12-07T17:38:49Z
+--- ORIENT-META: none (uncanonicalized — detect + bake before use) ---
+--- SHAPE: sorted_cm=[58.1, 60.4, 103.4], flatness=0.562, mid_ratio=0.584, flat=false, sliver=false ---
+
+=== CafeChair.glb ===
+GLB Version: 2, Total Size: 1765.2 KB
+Asset: Khronos glTF Blender I/O v5.2.41
+
+Mesh 0: "Cube.021"
+  Primitive 0:
+    Attributes: POSITION, NORMAL, TEXCOORD_0
+    Vertices: 5362
+    Bounding Box: min=[-0.291, -0.000, -0.266] max=[0.290, 1.033, 0.338]
+    Size: [0.581, 1.034, 0.604]
+    Normals: 5362 (all unit-length)
+    UVs: 5362 (all in [0,1])
+    Indices: 14997 (4999 triangles)
+    --- Triangle Quality ---
+    Total surface area: 3.4452
+    Triangle area range: [0.000000, 0.1042] (ratio: 648325.8x)
+    Degenerate triangles: 0
+    Angle range: [0.0°, 179.7°]
+    Vertex/triangle ratio: 1.07 (ideal ~0.5-0.6 for closed mesh)
+    Avg triangles per vertex: 2.8 (smooth mesh ~5-6)
+    Mode: TRIANGLES
+    Material: "gallinera_chair"
+      Metallic: 0
+      Has base color texture
+      Has metallic-roughness texture
+      Has normal map
+
+--- TOTALS ---
+Total meshes: 1
+Total vertices: 5362
+Total triangles: 4999
+Geometry size estimate: 196.9 KB
+
+Scene nodes: 1
+Textures: 3
+Images: 3
+  image/jpeg: 779.6 KB
+  image/jpeg: 134.7 KB
+  image/jpeg: 652.2 KB
+== normalize CafeTable --yaw=180 --ground --mark-canonical (front verified +Z in Blender; baked to CLAD canonical -Z)
+--- Normalize: current=[79.6 x 82.0 x 79.6] cm, scale=[1.0000, 1.0000, 1.0000], yaw=180°, ground=on, mark-canonical ---
+--- AABB (Lens Studio cm @ 100x import): 79.6 x 82.0 x 79.6 ---
+--- AABB center offset (cm): 0.0, 41.0, 0.0 ---
+--- AABB min corner (cm): -39.8, 0.0, -39.8 ---
+--- NORMALIZED: wrote Assets/GeneratedMeshes/CafeTable.glb (5269.4 KB) ---
+--- ORIENT-META: canonical=true, forward_axis=-Z, upright=true, grounded=true, v=1 ---
+== normalize CafeChair --yaw=180 --ground --mark-canonical (front verified +Z in Blender; baked to CLAD canonical -Z)
+--- Normalize: current=[58.1 x 103.4 x 60.4] cm, scale=[1.0000, 1.0000, 1.0000], yaw=180°, ground=on, mark-canonical ---
+--- AABB (Lens Studio cm @ 100x import): 58.1 x 103.4 x 60.4 ---
+--- AABB center offset (cm): 0.0, 51.7, 0.0 ---
+--- AABB min corner (cm): -29.0, 0.0, -30.2 ---
+--- NORMALIZED: wrote Assets/GeneratedMeshes/CafeChair.glb (1765.4 KB) ---
+--- ORIENT-META: canonical=true, forward_axis=-Z, upright=true, grounded=true, v=1 ---
+== Maya: skinned + morph targets + 3 clips. Facing verified +Z (toward the wearer) in Blender renders; deliberately NOT re-baked by normalize_glb.js (skinned mesh) and left unstamped; placed with yaw 0 so the speaker faces the wearer. forward_axis=+Z, upright=true, grounded=true (feet at y=0), completeness=verified
+== Leo: skinned + morph targets + 3 clips. Facing verified +Z (toward the wearer) in Blender renders; deliberately NOT re-baked by normalize_glb.js (skinned mesh) and left unstamped; placed with yaw 0 so the speaker faces the wearer. forward_axis=+Z, upright=true, grounded=true (feet at y=0), completeness=verified

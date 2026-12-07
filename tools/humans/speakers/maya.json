@@ -1,0 +1,41 @@
+{
+  "name": "Maya",
+  "note": "Original archetype: woman in her thirties, caf\u00e9 regular. Built from CC0 parts; not modelled on any real person.",
+  "gender": 0.0,
+  "age": 0.56,
+  "muscle": 0.45,
+  "weight": 0.45,
+  "height": 0.45,
+  "proportions": 0.7,
+  "race": {
+    "asian": 0.55,
+    "caucasian": 0.2,
+    "african": 0.25
+  },
+  "seed": 11,
+  "stature_m": 1.65,
+  "skin": "young_asian_female",
+  "eyebrows": "eyebrow010",
+  "hair": "ponytail01",
+  "hair_tint": 6047806,
+  "clothes": [
+    {
+      "asset": "toigo_fisherman_sweater",
+      "tint": 15786174
+    },
+    {
+      "asset": "toigo_wool_pants",
+      "tint": 7832442
+    },
+    {
+      "asset": "shoes02"
+    }
+  ],
+  "point_side": "r",
+  "point_dir": [
+    -0.35,
+    -0.88,
+    -0.12
+  ],
+  "eye_colour": "brown"
+}

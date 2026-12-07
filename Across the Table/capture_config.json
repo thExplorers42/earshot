@@ -1,0 +1,90 @@
+{
+ "schema_version": 1,
+ "level": "medium",
+ "validation_state": "validated",
+ "lens": "/Users/saurabh/.t3/worktrees/ar-with-specs/specs-conversation-3f2b86a4a63135cb/Across the Table",
+ "subject": "Speaker captions beside Maya/Leo and the audio-first guide HUD",
+ "skip_reset": false,
+ "fps": 3,
+ "max_dim": 640,
+ "method_order": [
+  "M1"
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "op": "preview_interact",
+   "label": "RunAndCollectLogsTool refresh (seq 1)",
+   "why": "fresh Lens start and log baseline"
+  },
+  {
+   "t": 5800,
+   "op": "shot",
+   "label": "preview_01_title",
+   "why": "mode choice after title"
+  },
+  {
+   "t": 9500,
+   "op": "pinch",
+   "label": "Primary control (Show me speech)"
+  },
+  {
+   "t": 13200,
+   "op": "shot",
+   "label": "preview_02_captions_cue",
+   "why": "off-view Leo cue at default view"
+  },
+  {
+   "t": 13300,
+   "op": "move_camera",
+   "label": "rotate yaw +45 toward Leo"
+  },
+  {
+   "t": 14400,
+   "op": "shot",
+   "label": "preview_03_captions_leo",
+   "why": "waiting caption beside Leo"
+  },
+  {
+   "t": 14500,
+   "op": "move_camera",
+   "label": "reset"
+  },
+  {
+   "t": 20900,
+   "op": "shot",
+   "label": "preview_04_captions_later",
+   "why": "Maya reply at default view"
+  },
+  {
+   "t": 47500,
+   "op": "preview_interact",
+   "label": "RunAndCollectLogsTool refresh (seq 2)"
+  },
+  {
+   "t": 56400,
+   "op": "pinch",
+   "label": "Secondary control (Guide me by sound)"
+  },
+  {
+   "t": 59900,
+   "op": "shot",
+   "label": "preview_05_guide_start"
+  },
+  {
+   "t": 65400,
+   "op": "shot",
+   "label": "preview_06_guide_later"
+  },
+  {
+   "t": 65500,
+   "op": "move_camera",
+   "label": "reset"
+  }
+ ],
+ "notes": "Executed by the caller's pid-guarded flow.mjs JSON-RPC runner (two step files), not capture_driver.py. Times are ms from the first Lens reset (18:23:15.35 UTC), derived from mcp-calls.log completion timestamps (approx. \u00b10.5 s). Pinches target scene-object names. No bypass of the Lens start flow; no editor_code.",
+ "limitations": [
+  "Caller-directed deviation from medium budget: six stills and one camera yaw (validator medium rules will flag this).",
+  "Executed with flow.mjs rather than capture_driver.py; no burst/record methods used."
+ ]
+}
