@@ -37,17 +37,23 @@ import json, re, sys
 T = sys.argv[1]; err = lambda *a: print(*a, file=sys.stderr)
 
 def crop(k):
+    # the Preview viewport has a 1-px black border; find full black lines (dark scene pixels are not lines)
     W, H = map(int, open(f"{T}/{k}.size").read().strip().split(","))
     d = open(f"{T}/{k}.gray", "rb").read(); px = lambda x, y: d[y * W + x]
-    y0 = H // 2
-    xs = [x for x in range(W // 2, W) if px(x, y0) <= 2]
-    # widest gap between black border columns in the right half
-    best = max(((b - a, a, b) for a, b in zip(xs, xs[1:])), default=None)
-    if not best or best[0] < W * 0.25: return None
-    _, x0, x1 = best; xc = (x0 + x1) // 2
-    ys = [y for y in range(H) if px(xc, y) <= 2]
-    gy = max(((b - a, a, b) for a, b in zip(ys, ys[1:])), default=None)
-    if not gy: return None
+    rows = [int(H * f) for f in (0.3, 0.45, 0.6, 0.75)]
+    cols = [x for x in range(W // 3, W) if all(px(x, y) <= 2 for y in rows)]
+    best = max(((b - a, a, b) for a, b in zip(cols, cols[1:])), default=None)
+    if not best or best[0] < W * 0.2: return None
+    _, x0, x1 = best
+    xs = list(range(x0 + 4, x1 - 3, 6))   # dense: a border line is black across the whole width
+    lines = [y for y in range(H) if all(px(x, y) <= 2 for x in xs)]
+    runs = []   # thin (<= 3 px) black runs are borders; thick ones are dark scene bands
+    for y in lines:
+        if runs and y == runs[-1][1] + 1: runs[-1][1] = y
+        else: runs.append([y, y])
+    runs = [r for r in runs if r[1] - r[0] <= 2]
+    gy = max(((b[0] - a[1], a[1], b[0]) for a, b in zip(runs, runs[1:])), default=None)
+    if not gy or gy[0] < H * 0.3: return None
     _, ya, yb = gy
     w, h = (x1 - x0 - 1) & ~1, (yb - ya - 1) & ~1
     return f"{w}:{h}:{x0+1}:{ya+1}"
@@ -73,7 +79,7 @@ def put(k, v, how):
     else: out[k] = f"{v:.2f}"; notes.append(f"{k}={v:.2f}  {how}")
 
 for k, name in (("g", "CROP_G"), ("c", "CROP_C")):
-    c = crop(k); out[name] = c or "780:1254:1258:212"
+    c = crop(k); out[name] = c or "780:1256:1258:212"
     notes.append(f"{name}={out[name]}  {'border detect' if c else 'fallback (default)'}")
 
 G = segs("g"); C = segs("c")
@@ -87,7 +93,7 @@ if ar is None:
     put("G_ARR", ar, "fallback: 'Maya is across the table' - 2.4 s")
 else:
     put("G_ARR", ar - 0.35, "STT 'you're at your seat'")
-l1 = find(C, r"sorry|late|seat free")
+l1 = find(C, r"\bsorry\b|\blate\b|seat free")
 hi_ = find(C, r"^\W*hi\b", (l1 or 0) - 1.5) if l1 else None
 if hi_ is not None and l1 is not None and hi_ <= l1: l1 = hi_
 put("C_L1", l1 - 0.35 if l1 else None, "STT Leo line 1")

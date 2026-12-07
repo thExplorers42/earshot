@@ -40,7 +40,9 @@ B = {}
 for ln in open(be):
     m = re.match(r'\s*([A-Z0-9_]+)=([^\s#]+)', ln)
     if m: B[m.group(1)] = m.group(2)
-f = lambda k: float(B[k])
+def f(k):
+    try: return float(B[k])
+    except (KeyError, ValueError): raise SystemExit(f"beats.env: {k} is missing or not a number ({B.get(k)}); fix it by eye, see edit-list.md")
 
 def dur(p):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p]).decode())
@@ -103,25 +105,25 @@ for fn, st, d, n in vo:
     print(f"  {st:7.2f}-{st+d:7.2f}  {fn} ({d:.2f} s)  {n}")
 print(f"\nLower third 'Across the Table · Your senses, bridged.' {LT0:.2f}-{LT1:.2f}")
 
-# ---- Filter graph
-g = []
+# ---- Pass 1 (one ffmpeg per segment, so frames of later segments are never buffered): seek, crop the
+# Preview viewport, scale to 672x1080 portrait, fades at the edges. Written as "ss|t|src|vf|af" lines.
+lines = []
 for i, ((s, a, b, _), o) in enumerate(zip(SEG, offs)):
     L = b - a
     crop = B["CROP_G"] if s == 0 else B["CROP_C"]
-    # one input per segment, opened with -ss/-t (fast seek), so no raw frames are buffered between segments
-    v = (f"[{i}:v]trim=duration={L:.3f},setpts=PTS-STARTPTS,fps={FPS},crop={crop},"
-         f"scale={PW}:{VH}:flags=lanczos,setsar=1")
-    au = (f"[{i}:a]atrim=duration={L:.3f},asetpts=PTS-STARTPTS,aresample=48000,"
-          f"aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=in:d=0.04,afade=t=out:st={L-0.06:.3f}:d=0.06")
-    if i in DIP:
-        v += f",fade=t=out:st={L-0.35:.3f}:d=0.35"; au = au.replace("d=0.06", "d=0.35").replace(f"st={L-0.06:.3f}", f"st={L-0.35:.3f}")
-    if i - 1 in DIP:
-        v += ",fade=t=in:st=0:d=0.35"; au = au.replace("afade=t=in:d=0.04", "afade=t=in:d=0.35")
-    if i == 0:
-        v += ",fade=t=in:st=0:d=0.6"
-    g.append(v + f"[v{i}]"); g.append(au + f"[a{i}]")
-n = len(SEG)
-g.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[vc][ac]")
+    v = f"fps={FPS},crop={crop},scale={PW}:{VH}:flags=lanczos,setsar=1"
+    ai, ao = 0.04, 0.06
+    if i in DIP: v += f",fade=t=out:st={L-0.35:.3f}:d=0.35"; ao = 0.35
+    if i - 1 in DIP: v += ",fade=t=in:st=0:d=0.35"; ai = 0.35
+    if i == 0: v += ",fade=t=in:st=0:d=0.6"
+    au = (f"aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,"
+          f"afade=t=in:d={ai},afade=t=out:st={L-ao:.3f}:d={ao}")
+    lines.append(f"{a:.3f}|{L:.3f}|{tg if s == 0 else tc}|{v}|{au}")
+open(f"{work}/segs.txt", "w").write("\n".join(lines) + "\n")
+
+# ---- Pass 2 graph: input 0 = concatenated segments, inputs 1..9 = narration
+g = []
+g.append("[0:v]setpts=PTS-STARTPTS[vc]"); g.append("[0:a]asetpts=PTS-STARTPTS[ac]")
 # portrait preview centred over a blurred, darkened copy of itself
 g.append("[vc]split=2[fg][bgsrc]")
 g.append(f"[bgsrc]scale=480:-2,crop=480:270,gblur=sigma=9,scale={VW}:{VH},eq=brightness=-0.10:saturation=0.75[bg]")
@@ -139,7 +141,7 @@ else:
 # narration: delay each line to its slot
 for k, (fn, st, d, _) in enumerate(vo):
     ms = int(round(st * 1000))
-    g.append(f"[{len(SEG)+k}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay={ms}|{ms}[n{k}]")
+    g.append(f"[{1+k}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay={ms}|{ms}[n{k}]")
 g.append("".join(f"[n{k}]" for k in range(len(vo))) +
          f"amix=inputs={len(vo)}:normalize=0:duration=longest,apad,atrim=end={TOTAL:.3f},loudnorm=I=-17:TP=-2:LRA=7,aresample=48000[narr]")
 g.append("[narr]asplit=2[narr1][narr2]")
@@ -147,13 +149,11 @@ g.append("[narr]asplit=2[narr1][narr2]")
 terms = [f"clip(min((t-{st-0.3:.2f})/0.3,({st+d+0.5:.2f}-t)/0.5),0,1)" for _, st, d, _ in vo]
 duck = terms[0]
 for tm in terms[1:]: duck = f"max({duck},{tm})"
-g.append(f"[ac]loudnorm=I=-21:TP=-3:LRA=9,aresample=48000,volume=eval=frame:volume='1-0.602*{duck}'[lens]")
+g.append(f"[ac]loudnorm=I=-21:TP=-3:LRA=9,aresample=48000,volume=eval=frame:volume='if(isnan(t),1,1-0.602*{duck})'[lens]")
 g.append(f"[lens][narr1]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89,"
          f"afade=t=out:st={TOTAL-1.2:.2f}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[aout]")
 open(f"{work}/graph.txt", "w").write(";\n".join(g))
-args = []
-for s_, a, b, _ in SEG:
-    args += ["-ss", f"{a:.3f}", "-t", f"{b-a+0.5:.3f}", "-i", tg if s_ == 0 else tc]
+args = ["-f", "concat", "-safe", "0", "-i", f"{work}/segs.ffconcat"]
 for fn, _, _, _ in vo:
     args += ["-i", f"{nar}/{fn}"]
 open(f"{work}/inputs.txt", "w").write("\n".join(args) + "\n")
@@ -165,16 +165,28 @@ cat "$OUT/film-plan.txt"
 # FAST=1: quick 640x360 graph check (ultrafast, no quality); default is the full 1920x1080 render.
 ENC=(-c:v libx264 -preset slow -crf 18)
 [ "${FAST:-0}" = 1 ] && ENC=(-s 640x360 -c:v libx264 -preset ultrafast -crf 32 -threads 2)
+SEGENC=(-c:v libx264 -preset fast -crf 12)
+[ "${FAST:-0}" = 1 ] && SEGENC=(-c:v libx264 -preset ultrafast -crf 30 -threads 2)
+k=0; echo "ffconcat version 1.0" > "$WORK/segs.ffconcat"
+while IFS='|' read -r ss tt src vf af; do
+  k=$((k+1))
+  [ -n "${LIMIT:-}" ] && tt=$LIMIT   # LIMIT=N: graph smoke test, N seconds per segment (timings meaningless)
+  ffmpeg -nostdin -v error -y -ss "$ss" -t "$tt" -i "$src" -vf "$vf" -af "$af" \
+    "${SEGENC[@]}" -pix_fmt yuv420p -c:a pcm_s16le -ar 48000 -ac 2 "$WORK/seg$k.mov"
+  echo "file '$WORK/seg$k.mov'" >> "$WORK/segs.ffconcat"
+  echo "segment $k done ($tt s)"
+done < "$WORK/segs.txt"
 IN_ARGS=()
 while IFS= read -r a; do IN_ARGS+=("$a"); done < "$WORK/inputs.txt"
 
+LIM=(); [ -n "${LIMIT:-}" ] && LIM=(-t "$LIMIT")
 ffmpeg -nostdin -hide_banner -y "${IN_ARGS[@]}" \
   -filter_complex "$(cat "$WORK/graph.txt")" \
   -map '[vout]' -map '[aout]' -map '[narr2]' \
   "${ENC[@]}" -pix_fmt yuv420p -r 30 -g 60 \
   -c:a aac -b:a 192k -ar 48000 -movflags +faststart \
   -map_metadata -1 -metadata title="Across the Table" \
-  "$WORK/both.mp4"
+  ${LIM[@]+"${LIM[@]}"} "$WORK/both.mp4"
 # film (video + final mix) and the narration-only stem
 ffmpeg -nostdin -v error -y -i "$WORK/both.mp4" -map 0:v -map 0:a:0 -c copy -movflags +faststart "$OUT/across-the-table-film.mp4"
 ffmpeg -nostdin -v error -y -i "$WORK/both.mp4" -map 0:a:1 -c copy "$OUT/film-vo-only.m4a"

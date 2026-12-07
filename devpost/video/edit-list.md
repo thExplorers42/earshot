@@ -15,7 +15,7 @@ The edit below is laid out on the real Lens timing measured from the two interim
 
 ## Format
 
-1920x1080, 30 fps. The portrait Preview viewport (crop `780:1254:1258:212` of the 2048x1536 window recording, which is the area inside the 1-px black border, so no toolbar or editor UI shows) is scaled to 672x1080 and centred over a blurred, darkened copy of itself. 16:9 is safer than vertical for Devpost and YouTube. There are no word cards: only the Lens's own frames plus one lower third at the close.
+1920x1080, 30 fps. The portrait Preview viewport (crop `780:1256:1258:212` of the 2048x1536 window recording, which is the area inside the 1-px black border, so no toolbar or editor UI shows) is scaled to 672x1080 and centred over a blurred, darkened copy of itself. 16:9 is safer than vertical for Devpost and YouTube. There are no word cards: only the Lens's own frames plus one lower third at the close.
 
 Sound: the Lens audio runs throughout (levelled to about −21 LUFS) and ducks **8 dB** (×0.398, 0.3 s in and 0.5 s out ramps) under each narration line. Narration is levelled to about −17 LUFS, and the final mix to −16 LUFS with a −1.5 dBTP ceiling. There's no music yet. The brief's soft piano bed would be a later addition (not generated, not licensed).
 

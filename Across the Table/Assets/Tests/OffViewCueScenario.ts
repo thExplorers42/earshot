@@ -33,6 +33,7 @@ export class OffViewCueScenario extends Scenario {
     await sleep(turnGapMs(turns[0]));
     expect(text("Speaker cue text").text).toBe("←  Maya");
     await turnHead(this, 0);
+    await sleep(400); // let one update run after the turn (the reveal happens on the next frame)
     expect(title("Maya")).toBe("Maya · line 2 of 5");
   }
 }

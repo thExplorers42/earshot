@@ -20,6 +20,8 @@ Built by [`tools/humans/build_speaker.py`](../tools/humans/build_speaker.py) in 
 | `toigo_wool_pants` | Maya | Pants 01 | MargaretToigo | CC0 | http://www.makehumancommunity.org/node/1194 |
 | `namuhekam_male_polo_shirt` | Leo | Shirts 01 | namuhekam | CC0 | http://www.makehumancommunity.org/node/2909 |
 | `cortu_cargo_pants` | Leo | Pants 01 | Cortu | CC0 | http://www.makehumancommunity.org/node/2798 |
+
+Each garment keeps its own CC0 diffuse texture (tinted by multiplying) and, where the pack ships one, its normal map: `shirt-knit-NORM.png` (fisherman sweater), `Polo_Normal_OpenGL.png` (polo), `cargo_pants_norm.png` (cargo pants), `shoes01_normal.png` (system shoes). These come from the same CC0 packs and authors listed above. `tools/humans/build_speaker.py` wires them into the exported glTF.
 | Visemes (15 Meta-style mouth shapes, `viseme_sil` … `viseme_U`) | Lip sync | Visemes 02 | Mika Suominen | CC0 | MakeHuman community asset packs |
 | Face units (`eyeBlinkLeft`, `eyeBlinkRight`, `mouthSmileLeft`, `mouthSmileRight`, `browInnerUp`) | Blinks and expression | Faceunits 01 | Mika Suominen | CC0 | MakeHuman community asset packs |
 

@@ -13,8 +13,8 @@ export class OnboardingScenario extends Scenario {
     await turnHead(this, 0);
     await sleep(500);
     // LEAF can attach a few seconds after the Lens starts; the ~3 s title may already be over.
-    if (title("Maya") === "Across the Table") {
-      expect(flat("Maya caption")).toBe("Your senses, bridged.");
+    if (title("Maya") === "Earshot") {
+      expect(flat("Maya caption")).toBe("Every voice, in sight.");
       expect(visible("Primary control")).toBe(false);
       await sleep(2900);
     } else {

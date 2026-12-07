@@ -1,11 +1,48 @@
-# Across the Table: your senses, bridged
+# Earshot
+
+**Every voice, in sight.**
+
+[![Earshot in Lens Studio Preview: Leo's line waits beside him](evidence/visual-upgrade/after-2-leo-caption.png)](<FILM_URL>)
+
+**[Watch the film (2:40)](<FILM_URL>)** · Planned with plan-lens, built by CLAD through the Lens Studio MCP, tested with LEAF.
+
+`Lens Studio 5.25.1` · `runs in Spectacles Interactive Preview` · `LEAF: 6 scenarios (see verification)` · `16/16 unit tests`
+
+[Run it](#run-it) · [What it does](#what-it-does) · [For judges](#for-judges) · [Measured](#measured-numbers) · [Real vs simulated](#what-is-real-and-what-is-simulated) · [Limitations](#limitations) · [How we built it](#how-we-built-it) · [Credits](evidence/CREDITS.md)
 
 A Snap Spectacles Lens for one café table and two kinds of guest. If you are Deaf or hard of hearing, it puts each person's words beside that person and tells you when someone out of view starts talking. If you are blind or have low vision, it guides you to your seat by sound. Both profiles are in one Lens, in one scene.
 
-- Demo video: _link to be added after upload_
+Team: Saurabh Gupta, Shiwani Mishra. Earshot was called "Across the Table" while we built it. The Lens Studio project folder, the code and the Lens's own title card still use that name.
+
+- Devpost write-up: [`devpost/WRITEUP.md`](devpost/WRITEUP.md)
 - Planning docs: [`devpost/`](devpost/) ([design brief](devpost/design-brief.md), [submission text](devpost/submission.md), [video story brief](devpost/video/story-brief.md), [shot list and voiceover](devpost/video/shot-list-and-voiceover.md))
 - Verification: [`prototype/verification.md`](prototype/verification.md)
 - Credits and licences: [`evidence/CREDITS.md`](evidence/CREDITS.md)
+
+## For judges
+
+| Criterion | Where it's answered |
+|---|---|
+| **Design**: a complete, coherent product | [What it does](#what-it-does): title, menu, two full loops, recovery (Missed that?, Stop guide), end states (summary, arrival) and retry (Start again, Change mode). [Design brief](devpost/design-brief.md) |
+| **Technical**: CLAD, Lens Studio, Lens Studio MCP, LEAF | [How we built it](#how-we-built-it): the pipeline, the [MCP call log](evidence/mcp-calls.log), [6 LEAF scenarios](#leaf-scenarios), 16 unit tests, the lens-evaluation panel and its fixes |
+| **Innovation** | A caption that waits beside an out-of-view speaker, with a chime from their side and an edge cue; a guide whose callouts come from the object they name, with a sonar that rises in pitch and speed. Both are in one Lens. |
+| **Presentation** | The film (`<FILM_URL>`), the [Devpost write-up and gallery captions](devpost/WRITEUP.md), and [What is real and what is simulated](#what-is-real-and-what-is-simulated) |
+
+## Measured numbers
+
+| What | Value | Source |
+|---|---|---|
+| LEAF scenarios | 6, one per done criterion. 6/6 passed in two consecutive full runs on the final build and 5/6 on a third (`across_offview_cue` flaked once). Final sign-off: see [verification](prototype/verification.md). | [`mcp-calls.log`](evidence/mcp-calls.log), `run_leaf_scenario` lines |
+| Unit tests | 16/16 pass (`node --test prototype/`) | [`prototype/`](prototype/) |
+| Spatial audio, right minus left | Off-view Leo's chime +4.4 to +5.2 dB, his voice +1–2 dB; Maya near centre −0.4 dB | [`spatial-audio-check.md`](evidence/audio/spatial-audio-check.md) |
+| Lens Studio MCP calls logged | 1,012, including 116 preview screenshots, 78 preview interactions, 27 TypeScript recompiles, 46 log collections, 102 LEAF scenario runs | [`mcp-calls.log`](evidence/mcp-calls.log), count at the time of writing |
+| Speaker meshes | about 28–31k triangles each | `tools/humans/build_speaker.py` |
+| Café props | 23.5k triangles or fewer each | `tools/cafe/build_cafe.py` |
+| Synthetic voice clips | 28 | [`CREDITS.md`](evidence/CREDITS.md) |
+| Sonar | 4 pitch steps, 659 → 1175 Hz; ping gap 1.6 s → 0.22 s | `AudioGuide.ts`, `tempAssetGen/gen_sfx_sonar.js` |
+| Off-view speaker | Leo at 42° right, outside the roughly 32° view; voice 0.35 s after the chime | `AcrossTheTable.ts` |
+| Guide arrival | at 55 cm or closer | `AudioGuide.ts` `arriveCm` |
+| Lens-evaluation panel (CLAD, medium), pre-fix build | critic 6, scientist 7. Seven of eight findings fixed; the eighth (no live mic) documented. Not re-scored after the fixes. | `Across the Table/eval_frames/20261207T182243Z-medium/judges.json` |
 
 ## Run it
 
@@ -14,28 +51,28 @@ A Snap Spectacles Lens for one café table and two kinds of guest. If you are De
 3. Open the Preview panel, choose the Spectacles device, and use Interactive Preview. You don't need Spectacles glasses.
 4. Pinch (click) the buttons with the mouse. Turn the preview camera to look left and right.
 
-The background is a **simulated room in Lens Studio Preview**. On glasses, your real room is the background. The Lens places only the café table, the chairs and the two speakers.
+The background is a **simulated room in Lens Studio Preview**. On glasses, your real room is the background. The Lens places only the café table, the chairs and the two speakers. Preview simulates the additive display, so bright parts of the room show through Lens content (for example the curtain fold behind Leo). That's the simulated optics, not a mesh.
 
-Optional, from the repo root: `node --test prototype/*.test.ts` runs the 14 unit tests for the conversation and guide models (Node 23.6 or later, which runs .ts files directly; we used Node 26).
+Optional, from the repo root: `node --test prototype/` runs the 16 unit tests for the conversation and guide models (Node 23.6 or later, which runs .ts files directly; we used Node 26).
 
 ## What it does
 
-**Opening.** The title "Across the Table" grows in with an easeOutBack overshoot and a short sound, with "Your senses, bridged." under it. After about 3 seconds (or one pinch) you get two choices: **Show me speech** and **Guide me by sound**. (`AcrossTheTable.ts`: `enterWelcome`, `renderSurfaces`, `renderControls`)
+**Opening.** The title (still the working title, "Across the Table") grows in with an easeOutBack overshoot and a short sound, with "Your senses, bridged." under it. After about 3 seconds (or one pinch) you get two choices: **Show me speech** and **Guide me by sound**. (`AcrossTheTable.ts`: `enterWelcome`, `renderSurfaces`, `renderControls`)
 
 **Show me speech (Deaf and hard of hearing).** Two seated speakers, Maya and Leo, have a five-line café conversation.
 - Each line appears beside the person who said it, with their name and "line N of 5". Position alone tells you who is talking.
-- Leo sits 42° to your right, outside the Spectacles view when you start. When a speaker out of view starts a line, a soft chime plays from their side, and an amber edge cue ("Leo →  is speaking") pulses at the edge of the view. Their voice starts 0.35 s after the chime.
+- Leo sits 42° to your right, outside the Spectacles view when you start. When a speaker out of view starts a line, a soft chime plays from their side, and a small amber edge cue ("Leo →", with "is speaking" under it) pulses at the edge of the view. Their voice starts 0.35 s after the chime.
 - The line **waits** until you turn toward the speaker. Nothing moves on while they are out of view.
 - Maya points toward the window as she says "I saved the one by the window."
-- **Missed that?** shows up to the last three lines with who said each. The speakers wait while it is open. **Back to live** resumes.
+- **Missed that?** shows up to the last three lines with who said each, for 15 seconds. The speakers wait while it is open. **Back to live** resumes.
 - **Show in Español** switches the visible captions to Spanish in place, and back.
 - After line 5, four amber rings burst about 0.28 s apart with a rising sound, and a summary shows: "You followed all 5 lines: 3 from Leo, 2 from Maya. 5 lines started out of view, and the arrow led you to each one." **Start again** replays; **Change mode** goes back to the choice.
 (`ScriptedConversation.ts`, `AcrossTheTable.ts`: `voice`, `renderCue`, `renderFinale`)
 
 **Guide me by sound (blind and low vision).** The café moves about 2.5 m ahead and to your left, and an audio guide walks you to your seat.
-- A calm synthetic voice says "Audio guide on. Walk slowly toward the tone." Then it gives short callouts with a clock direction and a step count, such as "Your seat, eleven o'clock, three steps." A chair near your path is announced first ("Chair, twelve o'clock, close."), and the table once when it comes within reach. If the seat is behind you, it says "Your seat, behind you. Turn around."
-- A sonar ping plays from the seat. It speeds up from 1.6 s to 0.22 s between pings as you get closer.
-- Faint amber outline rings mark the seat, the table and a stray chair, so a sighted viewer can see what the audio is doing. The seat ring pulses with each ping. A small heads-up line shows the last callout, with the label **Audio-first mode · simulated scene understanding**.
+- A calm synthetic voice says "Audio guide on. Walk slowly toward the tone." Then it gives short callouts with a clock direction and a step count, such as "Your seat, eleven o'clock, three steps." A chair near your path is announced first ("Chair, twelve o'clock, close."), and the table once when it comes within reach. If the seat is behind you, it says "Your seat, behind you. Turn around." Each callout plays from the position of the marker it names, at ear height, so the voice points the way to go. When you stand still, the same callout isn't repeated every gap.
+- A sonar ping plays from the seat. Its pitch rises in four steps (659, 784, 988 and 1175 Hz) and the gap between pings shrinks from 1.6 s to 0.22 s as you get closer.
+- Faint amber outline rings at seat and table height mark the seat, the table and a stray chair, so a sighted viewer can see what the audio is doing. The seat ring pulses with each ping. A small heads-up line shows the last callout, with the label **Audio-first mode · simulated scene understanding**.
 - Within 55 cm of the seat, the guide says "You're at your seat. Maya is across the table. Leo's chair is on your right." Then the Lens returns to the mode choice, with "You're seated." over it.
 (`AudioGuide.ts`, `AcrossTheTable.ts`: `startGuide`, `updateGuide`)
 
@@ -66,19 +103,21 @@ All audiences, settings and copy are our assumptions. We have not tested this wi
 - **Live captioning is not shipped.** Snap's on-device speech recognition (AsrModule) needs a signed-in, verified Snap account. In Lens Studio 5.25.1 Preview it refused with "Login to My Lenses is required for testing of the VoiceML API in the Preview panel." and a 401 on the token fetch ([log](evidence/live-mic-asr-preview-log.txt)). We did not sign in, so live ASR is not verified.
 - **Our own speech-to-text proxy was explored and not shipped.** Three findings stopped it: the Editor API has no Microphone audio asset type we could create from a script; the CLAD specs-internet notes say internet access disables audio and camera without Extended Permissions; and the AsrModule voice profile applies bystander speech rejection, which works against captioning other people.
 - **Scene understanding is hand-authored.** The guide's markers are placed in code. Real object finding would need camera access and a recognition model.
-- **Spatial audio needs checking.** A late Preview log warned that an Audio Listener component is missing for spatial audio. Until that is fixed and checked, the voices may not pan by direction in Preview.
-- The guide voice itself plays from one fixed spatial source near the café's origin (close to your seat). Direction comes from the spoken clock position, not from where that voice is placed. The sonar is the sound that comes from the seat.
+- **Spatial audio pans modestly in Preview and is unheard on device.** After we enabled position and distance effects and added an Audio Listener, a window-only recording measured right-minus-left of +4.4 to +5.2 dB for off-view Leo's chime, +1–2 dB for his voice and −0.4 dB for Maya near centre ([check](evidence/audio/spatial-audio-check.md)). The guide's per-marker callouts and the sonar use the same audio path but weren't measured separately.
 - Speaker identity and direction are fixed in the script. Real diarization and direction-of-arrival on device are not shown.
 - Readability, comfort and cue noticeability are untested on physical Spectacles.
 
 ## How we built it
 
+**Pipeline: plan-lens → [`devpost/design-brief.md`](devpost/design-brief.md) → CLAD via the Lens Studio MCP → LEAF.** The plan-lens interview produced the design brief and its done criteria. Claude Code, with CLAD, built the Lens through the Lens Studio MCP. LEAF tests each done criterion in Preview.
+
 ### CLAD and the Lens Studio MCP
-- Claude Code wrote the TypeScript and drove Lens Studio through the **Lens Studio MCP**, sending direct JSON-RPC calls to the editor's MCP endpoint. [`evidence/mcp-calls.log`](evidence/mcp-calls.log) has 550 log entries, including 89 preview screenshots, 48 preview interactions, 17 preview panel actions, 16 TypeScript recompiles, 11 log collections, and LEAF calls (`leaf_status`, `list_leaf_scenarios`, `run_leaf_scenario`).
+- Claude Code wrote the TypeScript and drove Lens Studio through the **Lens Studio MCP**, sending direct JSON-RPC calls to the editor's MCP endpoint. [`evidence/mcp-calls.log`](evidence/mcp-calls.log) has 1,012 logged calls at the time of writing: 571 preview camera moves, 116 preview screenshots, 102 LEAF scenario runs, 78 preview interactions, 46 log collections, 27 TypeScript recompiles, 18 preview panel actions, 14 editor code calls, and other LEAF calls (`set_leaf_execution_target`, `list_leaf_scenarios`, `leaf_status`).
 - **CLAD skills** we used:
   - `build-mesh` ingest and orientation checks for every GLB (Maya, Leo, CafeTable, CafeChair): [`evidence/clad-mesh-ingest.log`](evidence/clad-mesh-ingest.log).
-  - `build-sfx` to make all sound effects (cue chime, sonar ping, UI clicks and toggles, recap whooshes, arrival, finale, café bed): [`Across the Table/tempAssetGen/gen_sfx_cafe.js`](Across%20the%20Table/tempAssetGen/gen_sfx_cafe.js).
-  - The plan-lens skill pack for the design brief in `devpost/`.
+  - `build-sfx` to make all sound effects (cue chime, sonar ping, UI clicks and toggles, recap whooshes, arrival, finale, café bed): [`gen_sfx_cafe.js`](Across%20the%20Table/tempAssetGen/gen_sfx_cafe.js), plus the four rising sonar pings: [`gen_sfx_sonar.js`](Across%20the%20Table/tempAssetGen/gen_sfx_sonar.js).
+  - `lens-evaluation` (medium): a critic and a scientist scored the pre-fix build 6 and 7 ([`judges.json`](Across%20the%20Table/eval_frames/20261207T182243Z-medium/judges.json)). We then fixed seven of the eight findings: F1 Maya's pointing arm crossed the buttons, F2 the guide label sat over Leo, F3 the outline rings were invisible, F4 the cue was too big, F5 a callout repeated when you stood still, F6 the sonar did not rise in pitch, and F8 the speakers filled the view (now about 1.3 m away). F7, no live mic, is documented under Limitations. We have not re-scored since the fixes.
+  - The plan-lens skill pack for the design brief in `devpost/`. An agent answered the interview for Saurabh, so the brief marks its audience and design choices as assumptions.
 - UI uses Snap's UI Kit buttons (System 3 theme), so the same buttons work with a mouse in Preview, with LEAF, and with hands on device.
 
 ### LEAF scenarios
@@ -95,8 +134,10 @@ Registered in [`Assets/Tests/LeafIndex.ts`](Across%20the%20Table/Assets/Tests/Le
 
 The scenarios simulate head turns and walking by moving the Lens's world-fixed root, because Preview sets the camera pose every frame.
 
+**Result:** 6/6 passed in two consecutive full runs on the final build and 5/6 on a third (`across_offview_cue` flaked once). The final sign-off is in [`prototype/verification.md`](prototype/verification.md). [`evidence/leaf-results.json`](evidence/leaf-results.json) is from an earlier build and does not count for this one.
+
 ### Pure models and unit tests
-`ScriptedConversation.ts` and `AudioGuide.ts` use no Lens Studio APIs, so the same files run in the Lens and under `node --test` ([`prototype/conversation.test.ts`](prototype/conversation.test.ts), [`prototype/guide.test.ts`](prototype/guide.test.ts), 14 tests).
+`ScriptedConversation.ts` and `AudioGuide.ts` use no Lens Studio APIs, so the same files run in the Lens and under `node --test` ([`prototype/conversation.test.ts`](prototype/conversation.test.ts), [`prototype/guide.test.ts`](prototype/guide.test.ts), 16 tests, all passing).
 
 ### Asset build scripts (all written for this project)
 - [`tools/humans/build_speaker.py`](tools/humans/build_speaker.py): headless Blender + MPFB. Builds each speaker from a spec in [`tools/humans/speakers/`](tools/humans/speakers/) with a game-engine skeleton, CC0 clothing and hair, Visemes 02 and Faceunits 01 face morphs, and a world-space retarget of Quaternius UAL1 `Sitting_Idle_Loop` and `Sitting_Talking_Loop`. The Point clip is the talking loop with one arm aimed by code.
@@ -107,6 +148,7 @@ The scenarios simulate head turns and walking by moving the Lens's world-fixed r
 
 - Holding a line until the wearer sees it changes the problem. A caption that waits beside its speaker, plus an edge cue, solves "I didn't know you were talking to me", which a scrolling transcript cannot.
 - The Spectacles display is additive. Dark colours vanish, so all text is light, with a soft dark outline for bright rooms, and dark prop textures were brightened.
+- Turning spatial audio on is not enough on Spectacles: position and distance effects default to off. Measure it: before the fix, the off-view chime was within ±0.5 dB left to right.
 - Preview owns the camera pose, so automated tests have to move the world, not the head.
 - One pinch can arrive as two trigger events in Preview. The buttons ignore a second press within 0.8 s.
 - Text auto-wrap did not reflow after runtime resizing, so the Lens wraps captions itself (24 or 32 characters per row).

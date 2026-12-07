@@ -1,64 +1,42 @@
 {
-  "target": "Lens Studio 5.25.1 Interactive Preview, SPECS 27, Evening Room",
-  "editorPid": 86702,
-  "mcpPort": 50043,
-  "date": "2026-12-07",
-  "build": "winning pass: two speakers, edge cue, recap, summary, live-mic attempt; 0.8 s press debounce",
-  "scenarios": [
+  "build": "final (Earshot title, fixed framing/audio/materials), Lens Studio 5.25.1, Interactive Preview, Evening Room",
+  "date": "2026-12-08",
+  "target": "preview",
+  "runs": [
     {
-      "scenarioId": "across_onboarding",
-      "status": "succeeded",
-      "target": "preview",
-      "criterion": "C1 start state"
+      "started": "01:23:07 IST",
+      "results": {
+        "across_onboarding": "succeeded",
+        "across_offview_cue": "succeeded",
+        "across_translate": "succeeded",
+        "across_recall": "succeeded",
+        "across_complete_replay": "succeeded",
+        "across_audio_guide": "succeeded"
+      }
     },
     {
-      "scenarioId": "across_offview_cue",
-      "status": "succeeded",
-      "target": "preview",
-      "criterion": "C2 signature: off-view cue and waiting caption"
+      "started": "01:25:30 IST",
+      "results": {
+        "across_onboarding": "succeeded",
+        "across_offview_cue": "succeeded",
+        "across_translate": "succeeded",
+        "across_recall": "succeeded",
+        "across_complete_replay": "succeeded",
+        "across_audio_guide": "succeeded"
+      }
     },
     {
-      "scenarioId": "across_translate",
-      "status": "succeeded",
-      "target": "preview",
-      "criterion": "C3 translation"
-    },
-    {
-      "scenarioId": "across_recall",
-      "status": "succeeded",
-      "target": "preview",
-      "criterion": "C4 Missed that? recovery"
-    },
-    {
-      "scenarioId": "across_complete_replay",
-      "status": "succeeded",
-      "target": "preview",
-      "criterion": "C5 end summary and Start again"
-    },
-    {
-      "scenarioId": "across_live_mic",
-      "status": "succeeded",
-      "target": "preview",
-      "criterion": "C6 live mic mode (simulated ASR results)"
+      "started": "01:27:55 IST",
+      "results": {
+        "across_onboarding": "succeeded",
+        "across_offview_cue": "succeeded",
+        "across_translate": "succeeded",
+        "across_recall": "succeeded",
+        "across_complete_replay": "succeeded",
+        "across_audio_guide": "succeeded"
+      }
     }
   ],
-  "scenarioManagerLog": [
-    "I 22:34:15.725 [DefaultLeafScenarioManager] [  0.000s]RUNS: across_onboarding with args: []",
-    "I 22:34:17.039 [DefaultLeafScenarioManager] [  1.315s]PASSED: across_onboarding",
-    "I 22:34:18.904 [DefaultLeafScenarioManager] [  0.001s]RUNS: across_offview_cue with args: []",
-    "I 22:34:33.379 [DefaultLeafScenarioManager] [ 14.477s]PASSED: across_offview_cue",
-    "I 22:34:36.087 [DefaultLeafScenarioManager] [  0.000s]RUNS: across_translate with args: []",
-    "I 22:34:41.204 [DefaultLeafScenarioManager] [  5.119s]PASSED: across_translate",
-    "I 22:34:43.073 [DefaultLeafScenarioManager] [  0.000s]RUNS: across_recall with args: []",
-    "I 22:34:59.635 [DefaultLeafScenarioManager] [ 16.563s]PASSED: across_recall",
-    "I 22:35:02.050 [DefaultLeafScenarioManager] [  0.000s]RUNS: across_complete_replay with args: []",
-    "I 22:35:37.039 [DefaultLeafScenarioManager] [ 34.990s]PASSED: across_complete_replay",
-    "I 22:35:39.773 [DefaultLeafScenarioManager] [  0.000s]RUNS: across_live_mic with args: []",
-    "I 22:35:43.589 [DefaultLeafScenarioManager] [  3.818s]PASSED: across_live_mic"
-  ],
-  "notes": [
-    "Head turns in LEAF are simulated by rotating the Lens scene root around the viewer at the origin (see Assets/Tests/ConversationChecks.ts turnHead). Preview tracking rewrites the camera's world pose every frame, so a scenario cannot hold the camera itself; rotating a parent rig around the camera was tried and did not stick.",
-    "across_live_mic uses LEAF's LeafVoiceInteractor, which injects simulated ASR results into AsrModule's callbacks. It does not test the microphone or the real ASR service.",
-    "Earlier runs in this session (failures fixed): head-turn via camera rotation did not stick; recall expectation had a whitespace bug; the first scenario after a recompile timed out while the LEAF plugin reloaded its list."
-  ]
+  "summary": "18/18 scenario runs passed, three full passes in a row",
+  "calls_logged_in": "evidence/mcp-calls.log"
 }

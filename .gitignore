@@ -16,3 +16,4 @@ node_modules/
 foundry.env
 # raw window takes are large; final films go to YouTube
 *.mov
+evidence/recording/*.mov

@@ -640,8 +640,8 @@ export class AcrossTheTable extends BaseScriptComponent {
         showLabel = false;
         if (faced) {
           if (!this.titleDone(now)) {
-            title = "Across the Table";
-            text = "Your senses, bridged.";
+            title = "Earshot";
+            text = "Every voice, in sight.";
           } else {
             title = this.welcomeSkipTitle && this.greeting ? this.greeting.split(".")[0] + "." : "Hi!";
             text = this.welcomeSkipTitle && this.greeting ? this.greeting.split(". ").slice(1).join(". ") || "Choose a mode."
