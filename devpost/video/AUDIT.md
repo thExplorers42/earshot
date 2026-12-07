@@ -29,3 +29,17 @@ What is real, what is staged and what is AI, shot by shot. Film times are approx
 
 ## Build
 - Render script: `devpost/video/build_film_v2.sh` (ran on an Azure burst VM). Earlier renderer `build_film.sh` was for the interim takes and is unchanged.
+
+## Recut v2 (02:37 IST, 8 Dec): this is now final.mp4; v1 is kept as final_v1.mp4
+- **New opening:** the friend's family-dinner memory, spoken over a designed card. No dinner was filmed. Then a card with WHO figures: 430 million people with disabling hearing loss and 2.2 billion with a vision impairment (WHO fact sheets on deafness and hearing loss, and on blindness and vision impairment).
+- **New vision beat:** Earshot's own mission line, over a card with four real stills from the recording.
+- **Cards:** all are new HTML designs (Fraunces, Inter and IBM Plex Mono), rendered as stills. The build cards show real artefacts: the design brief, MCP log lines with timestamps converted to IST, the LEAF results, and the before/after pair.
+- **Voices:** the six new lines use ElevenLabs eleven_v3 (Brian and Jessica). The middle lines are reused from v1.
+- **Edit:** about 4 s cut from the guide walk, where a callout repeated. Nothing was sped up. The new narration plays at 1.05× tempo.
+- **Checks:** duration 169.9 s, −15.9 LUFS. A transcription of the final mix (gpt-4o-transcribe-diarize) heard every line in order with no overlaps. The one static stretch is 107.0–111.7 s, early in the guide. Nobody has listened to the film by ear.
+
+## Recut v3 (03:08 IST): this is now final.mp4; v2 is kept as final_v2.mp4
+- **Opening:** two AI-generated photoreal stills (FLUX.2-pro) of one hard-of-hearing girl at a family dinner, animated with a push-in, grain and a "[ laughter ]" caption. No real person is shown.
+- **Cards:** every card is in the Skills Atlas "lumen" style. A lumen stage plate replaces the black sides behind the Preview footage. The cue timecodes on the cards are decorative, not synced to the edit.
+- **Narration and audio:** identical to v2 (transcription verified). The narration runs through the vision and process cards and the end.
+- **File:** 94 MB at 4.3 Mbps, so it fits under GitHub's 100 MB file limit.

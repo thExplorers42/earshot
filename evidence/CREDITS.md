@@ -65,3 +65,11 @@ UI Kit (buttons, System 3 theme) and LEAF (test scenarios) are Snap packages tha
 ## Technique credit
 
 The MakeHuman/MPFB build and Quaternius retarget approach follows a technique from Saurabh Gupta's earlier Meta VR work. The scripts here were written fresh for this project, and no code was copied.
+
+## Demo film (devpost/video/final.mp4)
+
+- **Opening images:** two photoreal stills of a hard-of-hearing girl at a family dinner, generated with FLUX.2-pro on Azure AI Foundry (`devpost/video/opening/`). They are AI images, not photographs of real people, and are disclosed in upload.md.
+- **Card typefaces:** Unbounded, Archivo and IBM Plex Mono (SIL Open Font License), from the Skills Atlas "lumen" exhibit, whose craft the card design follows.
+- **Voices:** ElevenLabs ("Brian" and "Jessica"; eleven_v3 and eleven_multilingual_v2).
+- **Music:** a procedurally synthesized bed (`devpost/video/bed.py`).
+- **Statistics:** WHO fact sheets "Deafness and hearing loss" and "Blindness and vision impairment".

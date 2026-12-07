@@ -4,7 +4,7 @@
 
 A Snap Spectacles Lens for one café table and two kinds of guest. If you can't hear, it puts each person's words beside that person and tells you when someone out of view starts talking. If you can't see, it walks you to your seat by sound.
 
-- Film: `<FILM_URL>` (2:40)
+- Film: https://youtu.be/Nm-VX64FZ-M (2:50)
 - Repo: https://github.com/thExplorers42/earshot
 - Team: Saurabh Gupta, Shiwani Mishra
 
@@ -18,6 +18,8 @@ A Snap Spectacles Lens for one café table and two kinds of guest. If you can't 
 Deaf and hard-of-hearing people in group conversations, and blind and low-vision people finding a seat in a busy place. These are our assumed audiences. We have not tested with them yet.
 
 ## Inspiration
+
+At a family dinner, everyone laughs and she's the last to know why. More than 430 million people live with disabling hearing loss and 2.2 billion with a vision impairment ([WHO](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss), [WHO](https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment)). Our mission: **No one left outside a conversation, whether they can't hear, can't see or don't speak the language.**
 
 Talking to people shouldn't be hard just because you can't hear or can't see. Most accessibility tools make you hold a phone and look down, and that breaks the flow of real life.
 
@@ -111,7 +113,7 @@ You open the Lens (its title card still shows our working title, "Across the Tab
 | **Design**: a complete, coherent product | [What it does](#what-it-does): title, menu, two full loops, recovery (Missed that?, Stop guide), end states and retry. [Design brief](design-brief.md) |
 | **Technical**: CLAD, Lens Studio, MCP, LEAF | [How we built it](#how-we-built-it): the pipeline, 1,012 MCP calls, 6 LEAF scenarios, 16 unit tests, the eval panel and its fixes |
 | **Innovation** | A caption that waits beside an out-of-view speaker, and a guide whose voice comes from the thing it names. Both are in [What it does](#what-it-does) |
-| **Presentation** | The film (`<FILM_URL>`), the [gallery captions](#gallery-captions) and [What is real and what is simulated](#earshot) |
+| **Presentation** | The film (https://youtu.be/Nm-VX64FZ-M), the [gallery captions](#gallery-captions) and [What is real and what is simulated](#earshot) |
 
 ## Gallery captions
 

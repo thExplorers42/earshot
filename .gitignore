@@ -17,3 +17,4 @@ foundry.env
 # raw window takes are large; final films go to YouTube
 *.mov
 evidence/recording/*.mov
+devpost/video/final_master.mp4

@@ -2,15 +2,15 @@
 
 **Every voice, in sight.**
 
-[![Earshot in Lens Studio Preview: Leo's line waits beside him](evidence/visual-upgrade/after-2-leo-caption.png)](<FILM_URL>)
+[![Earshot in Lens Studio Preview: Leo's line waits beside him](evidence/visual-upgrade/after-2-leo-caption.png)](https://youtu.be/Nm-VX64FZ-M)
 
-**[Watch the film (2:40)](<FILM_URL>)** · Planned with plan-lens, built by CLAD through the Lens Studio MCP, tested with LEAF.
+**[Watch the film (2:50)](https://youtu.be/Nm-VX64FZ-M)** · Planned with plan-lens, built by CLAD through the Lens Studio MCP, tested with LEAF.
 
 `Lens Studio 5.25.1` · `runs in Spectacles Interactive Preview` · `LEAF: 6 scenarios (see verification)` · `16/16 unit tests`
 
 [Run it](#run-it) · [What it does](#what-it-does) · [For judges](#for-judges) · [Measured](#measured-numbers) · [Real vs simulated](#what-is-real-and-what-is-simulated) · [Limitations](#limitations) · [How we built it](#how-we-built-it) · [Credits](evidence/CREDITS.md)
 
-A Snap Spectacles Lens for one café table and two kinds of guest. If you are Deaf or hard of hearing, it puts each person's words beside that person and tells you when someone out of view starts talking. If you are blind or have low vision, it guides you to your seat by sound. Both profiles are in one Lens, in one scene.
+**No one left outside a conversation, whether they can't hear, can't see or don't speak the language.** Earshot is a first step toward that: a Snap Spectacles Lens for one café table and two kinds of guest. If you are Deaf or hard of hearing, it puts each person's words beside that person and tells you when someone out of view starts talking. If you are blind or have low vision, it guides you to your seat by sound. Both profiles are in one Lens, in one scene.
 
 Team: Saurabh Gupta, Shiwani Mishra. Earshot was called "Across the Table" while we built it. The Lens Studio project folder, the code and the Lens's own title card still use that name.
 
@@ -26,7 +26,7 @@ Team: Saurabh Gupta, Shiwani Mishra. Earshot was called "Across the Table" while
 | **Design**: a complete, coherent product | [What it does](#what-it-does): title, menu, two full loops, recovery (Missed that?, Stop guide), end states (summary, arrival) and retry (Start again, Change mode). [Design brief](devpost/design-brief.md) |
 | **Technical**: CLAD, Lens Studio, Lens Studio MCP, LEAF | [How we built it](#how-we-built-it): the pipeline, the [MCP call log](evidence/mcp-calls.log), [6 LEAF scenarios](#leaf-scenarios), 16 unit tests, the lens-evaluation panel and its fixes |
 | **Innovation** | A caption that waits beside an out-of-view speaker, with a chime from their side and an edge cue; a guide whose callouts come from the object they name, with a sonar that rises in pitch and speed. Both are in one Lens. |
-| **Presentation** | The film (`<FILM_URL>`), the [Devpost write-up and gallery captions](devpost/WRITEUP.md), and [What is real and what is simulated](#what-is-real-and-what-is-simulated) |
+| **Presentation** | The film (https://youtu.be/Nm-VX64FZ-M), the [Devpost write-up and gallery captions](devpost/WRITEUP.md), and [What is real and what is simulated](#what-is-real-and-what-is-simulated) |
 
 ## Measured numbers
 
